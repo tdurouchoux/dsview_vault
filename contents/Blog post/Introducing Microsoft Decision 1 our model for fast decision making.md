@@ -56,7 +56,7 @@ Microsoft-Decision-1 is a new decision-scoring model optimized for low-latency, 
 
 ## Topics
 
-![[topics/Platform/Microsoft Azure AI Foundry]]
+![[topics/Platform/Microsoft Foundry]]
 
 ![[topics/Platform/OpenRouter]]
 

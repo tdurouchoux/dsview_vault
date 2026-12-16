@@ -28,7 +28,7 @@ Mistral Small 3.1 is an advanced AI model released under the Apache 2.0 license,
 
 ![[topics/Platform/Vertex AI]]
 
-![[topics/Platform/Microsoft Azure AI Foundry]]
+![[topics/Platform/Microsoft Foundry]]
 
 ![[topics/Platform/La Plateforme]]
 

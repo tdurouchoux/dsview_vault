@@ -32,6 +32,6 @@ User feedback highlights both the model's strengths and areas for improvement, w
 
 ![[topics/Model/Phi]]
 
-![[topics/Platform/Microsoft Azure AI Foundry]]
+![[topics/Platform/Microsoft Foundry]]
 
 ![[topics/Platform/Hugging Face]]

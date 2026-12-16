@@ -57,4 +57,4 @@ Gemini Robotics ER 2 is Google’s latest embodied reasoning model for robotics,
 
 ![[topics/Concept/Vision Language Action VLA Models]]
 
-![[topics/Platform/Gemini Enterprise Agent Platform]]
+![[topics/Platform/Google Agent Platform]]

@@ -45,7 +45,7 @@ Claude Code now supports **dynamic workflows**, enabling AI agents to autonomous
 
 ![[topics/Platform/Vertex AI]]
 
-![[topics/Platform/Microsoft Azure AI Foundry]]
+![[topics/Platform/Microsoft Foundry]]
 
 ![[topics/Concept/AI Agent Workflows]]
 

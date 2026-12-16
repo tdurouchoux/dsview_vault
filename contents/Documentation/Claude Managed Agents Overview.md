@@ -53,4 +53,4 @@ Claude Managed Agents is a pre-built, configurable agent harness for running Cla
 
 ![[topics/Tool/Claude Managed Agents]]
 
-![[topics/Platform/Claude Platform on AWS]]
+![[topics/Platform/Claude Platform]]
