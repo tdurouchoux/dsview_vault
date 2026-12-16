@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-01-25'
 link: https://neptune.ai/blog/arima-vs-prophet-vs-lstm
 read_priority: 1
 relevance: 0

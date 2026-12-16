@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-04-20'
 link: https://readmedium.com/https://towardsdatascience.com/measuring-the-speed-of-new-pandas-2-0-against-polars-and-datatable-still-not-good-enough-e44dc78f6585
 read_priority: 1
 relevance: 0

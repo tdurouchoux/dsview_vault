@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-04'
 link: https://github.com/lotus-data/lotus
 read_priority: 0
 relevance: 4

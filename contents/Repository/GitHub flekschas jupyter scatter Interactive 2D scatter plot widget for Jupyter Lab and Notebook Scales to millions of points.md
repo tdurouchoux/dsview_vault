@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-12'
 link: https://github.com/flekschas/jupyter-scatter
 read_priority: 0
 relevance: 3

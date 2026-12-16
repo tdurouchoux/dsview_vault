@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-03-14'
 link: https://www.lemonde.fr/en/european-union/article/2024/03/13/european-parliament-adopts-historic-ai-act_6615022_156.html
 read_priority: 1
 relevance: 0

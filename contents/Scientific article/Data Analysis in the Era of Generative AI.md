@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-08'
 link: https://arxiv.org/pdf/2409.18475
 read_priority: 4
 relevance: 0

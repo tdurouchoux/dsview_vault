@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-18'
 link: https://github.com/StructuredLabs/preswald
 read_priority: 4
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-26'
 link: https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/
 read_priority: 0
 relevance: 5

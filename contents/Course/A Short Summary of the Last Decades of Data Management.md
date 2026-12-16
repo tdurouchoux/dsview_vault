@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-16'
 link: https://www.youtube.com/watch?app=desktop&v=-wCzn9gKoUk
 read_priority: 1
 relevance: 0

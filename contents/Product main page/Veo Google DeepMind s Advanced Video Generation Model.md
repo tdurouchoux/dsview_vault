@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-22'
 link: https://deepmind.google/models/veo/
 read_priority: 0
 relevance: 3

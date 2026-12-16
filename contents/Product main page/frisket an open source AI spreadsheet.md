@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-30'
 link: https://frisket.dev/
 read_priority: 0
 relevance: 5

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-07'
 link: https://github.com/lyogavin/airllm
 read_priority: 0
 relevance: 5
@@ -51,18 +52,18 @@ AirLLM enables running and training massive LLMs (up to 2.8T parameters) on cons
 
 ## Topics
 
+![[topics/Concept/Model Compression]]
+
+![[topics/Model/DeepSeek V3]]
+
+![[topics/Model/LLaMA]]
+
+![[topics/Model/Qwen3]]
+
 ![[topics/Library/AirLLM]]
 
 ![[topics/Model/Kimi K3]]
 
 ![[topics/Model/Qwen3 8 Flash Next]]
 
-![[topics/Model/Qwen3]]
-
-![[topics/Model/DeepSeek V3]]
-
-![[topics/Model/LLaMA]]
-
 ![[topics/Concept/Layer wise Streaming]]
-
-![[topics/Concept/Model Compression]]

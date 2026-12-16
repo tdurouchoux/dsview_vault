@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-15'
 link: https://taalas.com/the-path-to-ubiquitous-ai/
 read_priority: 2
 relevance: 0

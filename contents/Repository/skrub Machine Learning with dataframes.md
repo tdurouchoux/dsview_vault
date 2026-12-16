@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-01'
 link: https://skrub-data.org/stable/
 read_priority: 1
 relevance: 0

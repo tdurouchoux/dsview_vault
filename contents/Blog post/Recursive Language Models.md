@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-01'
 link: https://alexzhang13.github.io/blog/2025/rlm/
 read_priority: 5
 relevance: 0
@@ -60,16 +61,16 @@ Recursive Language Models (RLMs) introduce a novel inference strategy where LMs 
 
 ## Topics
 
+![[topics/Model/GPT]]
+
+![[topics/Concept/Context Rot]]
+
+![[topics/Platform/Oolong]]
+
+![[topics/Concept/Recursive Language Models RLMs]]
+
 ![[topics/Library/REPL]]
 
 ![[topics/Dataset/BrowseComp Plus]]
 
 ![[topics/Library/BM25]]
-
-![[topics/Model/GPT]]
-
-![[topics/Concept/Recursive Language Models RLMs]]
-
-![[topics/Platform/Oolong]]
-
-![[topics/Concept/Context Rot]]

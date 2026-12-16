@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-07-10'
 link: https://www.coursera.org/learn/stanford-statistics
 read_priority: 5
 relevance: 0

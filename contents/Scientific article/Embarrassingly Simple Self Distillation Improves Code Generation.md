@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-27'
 link: https://arxiv.org/pdf/2604.01193
 read_priority: 5
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-23'
 link: https://developer.chrome.com/blog/speculation-rules-improvements
 read_priority: 1
 relevance: 0

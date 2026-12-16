@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-06-03'
 link: https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/
 read_priority: 5
 relevance: 0

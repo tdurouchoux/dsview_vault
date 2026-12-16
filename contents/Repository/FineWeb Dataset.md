@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-29'
 link: https://huggingface.co/datasets/HuggingFaceFW/fineweb/blob/main/README.md
 read_priority: 1
 relevance: 0

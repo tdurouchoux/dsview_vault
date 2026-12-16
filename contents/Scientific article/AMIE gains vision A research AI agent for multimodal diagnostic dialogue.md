@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-05'
 link: https://research.google/blog/amie-gains-vision-a-research-ai-agent-for-multi-modal-diagnostic-dialogue/
 read_priority: 0
 relevance: 4

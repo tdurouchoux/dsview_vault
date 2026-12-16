@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-08-08'
 link: https://github.blog/news-insights/product-news/introducing-github-models/
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-05-05'
 link: https://v2.talos.wtf/
 read_priority: 5
 relevance: 0

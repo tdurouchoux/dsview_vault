@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-03-20'
 link: https://argilla.io/
 read_priority: 0
 relevance: 4

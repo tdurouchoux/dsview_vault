@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-20'
 link: https://github.com/jlowin/fastmcp
 read_priority: 4
 relevance: 0

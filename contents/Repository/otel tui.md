@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-17'
 link: https://github.com/ymtdzzz/otel-tui
 read_priority: 0
 relevance: 3
@@ -55,20 +56,20 @@ otel-tui is a terminal-based OpenTelemetry viewer supporting multiple telemetry 
 
 ## Topics
 
-![[topics/Tool/otel tui]]
+![[topics/Platform/Docker]]
 
-![[topics/Tool/Zipkin]]
-
-![[topics/Tool/Prometheus]]
-
-![[topics/Tool/Datadog]]
-
-![[topics/Library/gRPC]]
+![[topics/Concept/OpenTelemetry]]
 
 ![[topics/Platform/Homebrew]]
 
 ![[topics/Platform/Nix]]
 
-![[topics/Concept/OpenTelemetry]]
+![[topics/Library/gRPC]]
 
-![[topics/Platform/Docker]]
+![[topics/Tool/Datadog]]
+
+![[topics/Tool/Prometheus]]
+
+![[topics/Tool/Zipkin]]
+
+![[topics/Tool/otel tui]]

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-03'
 link: https://github.com/upstash/context7
 read_priority: 0
 relevance: 4

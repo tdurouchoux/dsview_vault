@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-19'
 link: https://huggingface.co/blog/jupyter-agent-2
 read_priority: 0
 relevance: 4

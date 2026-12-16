@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-14'
 link: https://github.com/spcl/graph-of-thoughts
 read_priority: 1
 relevance: 0

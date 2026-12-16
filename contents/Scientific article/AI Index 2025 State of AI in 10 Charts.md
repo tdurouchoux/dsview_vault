@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-19'
 link: https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts
 read_priority: 0
 relevance: 2

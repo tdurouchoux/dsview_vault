@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-07-10'
 link: https://marc.ai/probabilistic-chess.html
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-06'
 link: https://twotimespi.dev/
 read_priority: 0
 relevance: 4

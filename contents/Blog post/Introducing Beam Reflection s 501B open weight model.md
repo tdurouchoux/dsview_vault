@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-06'
 link: https://reflection.ai/blog/introducing-beam
 read_priority: 0
 relevance: 4
@@ -63,11 +64,17 @@ Reflection AI introduces Beam, a 501B-parameter open-weight sparse Mixture-of-Ex
 
 ## Topics
 
+![[topics/Concept/Reinforcement Learning from Human Feedback RLHF]]
+
+![[topics/Concept/Mixture of Experts MoE]]
+
+![[topics/Platform/Hugging Face]]
+
+![[topics/Concept/SWE bench]]
+
 ![[topics/Model/Beam]]
 
 ![[topics/Tool/NVIDIA GB300 GPUs]]
-
-![[topics/Concept/SWE bench]]
 
 ![[topics/Dataset/Terminal Bench]]
 
@@ -76,9 +83,3 @@ Reflection AI introduces Beam, a 501B-parameter open-weight sparse Mixture-of-Ex
 ![[topics/Concept/Multi Teacher On Policy Distillation MOPD]]
 
 ![[topics/Concept/Apache 2 0 License]]
-
-![[topics/Platform/Hugging Face]]
-
-![[topics/Concept/Mixture of Experts MoE]]
-
-![[topics/Concept/Reinforcement Learning from Human Feedback RLHF]]

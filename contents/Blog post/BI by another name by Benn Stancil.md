@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-14'
 link: https://benn.substack.com/p/bi-by-another-name
 read_priority: 3
 relevance: 0

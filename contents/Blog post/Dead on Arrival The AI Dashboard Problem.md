@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-05-27'
 link: https://thedatavist.substack.com/p/dead-on-arrival-the-ai-dashboard
 read_priority: 4
 relevance: 0

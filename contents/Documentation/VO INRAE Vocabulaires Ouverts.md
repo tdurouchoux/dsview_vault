@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-16'
 link: https://vocabulaires-ouverts.inrae.fr/
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-17'
 link: https://www.anthropic.com/news/claude-for-financial-services
 read_priority: 0
 relevance: 3

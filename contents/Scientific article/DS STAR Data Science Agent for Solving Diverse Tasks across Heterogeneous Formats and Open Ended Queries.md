@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-06-05'
 link: https://arxiv.org/pdf/2509.21825
 read_priority: 5
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-12'
 link: https://www.stateof.ai/
 read_priority: 5
 relevance: 0

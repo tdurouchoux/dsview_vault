@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-02-08'
 link: https://www.anthropic.com/research/AI-assistance-coding-skills
 read_priority: 5
 relevance: 0

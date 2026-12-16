@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-12'
 link: https://github.com/Nixtla/nixtla/tree/main/experiments/foundation-time-series-arena
 read_priority: 1
 relevance: 0

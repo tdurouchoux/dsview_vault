@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-29'
 link: https://github.com/getmaxun/maxun
 read_priority: 0
 relevance: 2

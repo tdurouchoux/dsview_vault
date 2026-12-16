@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-04-06'
 link: https://readmedium.com/https://towardsdatascience.com/graph-machine-learning-an-overview-c996e53fab90
 read_priority: 1
 relevance: 0

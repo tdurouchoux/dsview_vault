@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-12'
 link: https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1
 read_priority: 4
 relevance: 0

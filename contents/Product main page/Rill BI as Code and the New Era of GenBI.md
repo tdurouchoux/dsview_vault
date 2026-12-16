@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-09'
 link: https://www.rilldata.com/blog/bi-as-code-and-the-new-era-of-genbi
 read_priority: 2
 relevance: 0

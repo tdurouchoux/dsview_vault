@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-19'
 link: https://arxiv.org/pdf/2509.04664
 read_priority: 3
 relevance: 0

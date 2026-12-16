@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-29'
 link: https://research.google/blog/the-evolution-of-graph-learning/
 read_priority: 5
 relevance: 0

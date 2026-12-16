@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-16'
 link: https://github.com/VikParuchuri/surya
 read_priority: 3
 relevance: 0

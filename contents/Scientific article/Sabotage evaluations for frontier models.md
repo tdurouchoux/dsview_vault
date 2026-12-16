@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-22'
 link: https://www.anthropic.com/research/sabotage-evaluations
 read_priority: 3
 relevance: 0

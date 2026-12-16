@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://github.com/chiphuyen/aie-book/blob/main/resources.md
 read_priority: 4
 relevance: 0

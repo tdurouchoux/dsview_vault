@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-10'
 link: https://opensource.posit.co/resources/cheatsheets/polars/
 read_priority: 0
 relevance: 4
@@ -79,6 +80,14 @@ Polars is a high-performance DataFrame library for Python, offering an expressiv
 
 ## Topics
 
+![[topics/Library/Polars]]
+
+![[topics/Platform/Polars Cloud]]
+
+![[topics/Library/Apache Arrow]]
+
+![[topics/Library/plotnine]]
+
 ![[topics/Library/Great Tables]]
 
 ![[topics/Concept/LazyFrame]]
@@ -88,11 +97,3 @@ Polars is a high-performance DataFrame library for Python, offering an expressiv
 ![[topics/Concept/DataFrame]]
 
 ![[topics/Concept/Series]]
-
-![[topics/Library/Polars]]
-
-![[topics/Library/plotnine]]
-
-![[topics/Platform/Polars Cloud]]
-
-![[topics/Library/Apache Arrow]]

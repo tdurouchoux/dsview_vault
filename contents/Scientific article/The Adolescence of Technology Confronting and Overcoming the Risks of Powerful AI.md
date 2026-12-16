@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-02-03'
 link: https://www.darioamodei.com/essay/the-adolescence-of-technology
 read_priority: 4
 relevance: 0

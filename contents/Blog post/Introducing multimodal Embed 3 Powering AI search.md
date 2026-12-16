@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-26'
 link: https://cohere.com/blog/multimodal-embed-3
 read_priority: 3
 relevance: 0

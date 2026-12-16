@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-04'
 link: https://www.tpc.org/tpcds/
 read_priority: 0
 relevance: 2

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-10-25'
 link: https://masonjwang.com/writing/reading-research
 read_priority: 5
 relevance: 0

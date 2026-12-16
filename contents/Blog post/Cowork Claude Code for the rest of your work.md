@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-29'
 link: https://claude.com/blog/cowork-research-preview
 read_priority: 0
 relevance: 4

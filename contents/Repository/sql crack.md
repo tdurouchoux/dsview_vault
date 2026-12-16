@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-03-31'
 link: https://github.com/buva7687/sql-crack
 read_priority: 0
 relevance: 3

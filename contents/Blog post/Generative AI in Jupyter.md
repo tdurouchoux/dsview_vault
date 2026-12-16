@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-14'
 link: https://blog.jupyter.org/generative-ai-in-jupyter-3f7174824862
 read_priority: 1
 relevance: 0

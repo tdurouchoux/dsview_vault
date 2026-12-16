@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-15'
 link: https://m-clark.github.io/posts/2026-03-01-dl-for-tabular-foundational/
 read_priority: 0
 relevance: 5

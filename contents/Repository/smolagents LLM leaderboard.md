@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-16'
 link: https://huggingface.co/spaces/smolagents/smolagents-leaderboard
 read_priority: 3
 relevance: 0

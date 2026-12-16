@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-19'
 link: https://developers.googleblog.com/en/introducing-embeddinggemma/
 read_priority: 2
 relevance: 0

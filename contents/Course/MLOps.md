@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-12'
 link: https://www.youtube.com/playlist?list=PLw-i55H2Io6i7oaSoQSfMNGibiXtfr1Mn
 read_priority: 1
 relevance: 0

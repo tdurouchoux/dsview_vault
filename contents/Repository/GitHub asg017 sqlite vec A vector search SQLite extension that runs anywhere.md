@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-03'
 link: https://github.com/asg017/sqlite-vec
 read_priority: 0
 relevance: 4

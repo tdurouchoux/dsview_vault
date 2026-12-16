@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-17'
 link: https://huggingface.co/blog/aisheets
 read_priority: 5
 relevance: 0

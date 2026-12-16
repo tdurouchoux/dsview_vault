@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-12'
 link: https://www.startdataengineering.com/post/design-patterns/
 read_priority: 1
 relevance: 0

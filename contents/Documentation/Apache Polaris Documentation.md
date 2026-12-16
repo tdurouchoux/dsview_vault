@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-05'
 link: https://polaris.apache.org/releases/1.2.0/
 read_priority: 3
 relevance: 0

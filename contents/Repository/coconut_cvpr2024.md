@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-29'
 link: https://github.com/bytedance/coconut_cvpr2024
 read_priority: 1
 relevance: 0

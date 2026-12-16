@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-01-22'
 link: https://data-people-group.github.io/blogs/2025/01/13/docwrangler/
 read_priority: 3
 relevance: 0

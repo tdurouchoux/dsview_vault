@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-04'
 link: https://infinitefaculty.substack.com/p/memorization-vs-generalization-in
 read_priority: 0
 relevance: 3

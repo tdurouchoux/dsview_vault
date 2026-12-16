@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-18'
 link: https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/
 read_priority: 4
 relevance: 0

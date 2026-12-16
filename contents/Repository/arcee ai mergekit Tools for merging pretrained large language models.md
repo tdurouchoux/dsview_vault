@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-08'
 link: https://github.com/arcee-ai/mergekit
 read_priority: 3
 relevance: 0

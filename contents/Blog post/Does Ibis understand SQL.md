@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-09'
 link: https://ibis-project.org/posts/does-ibis-understand-sql/
 read_priority: 5
 relevance: 0

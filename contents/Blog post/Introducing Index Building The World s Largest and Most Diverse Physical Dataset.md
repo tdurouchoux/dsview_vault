@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-12'
 link: https://www.figure.ai/news/introducing-index
 read_priority: 0
 relevance: 5
@@ -44,6 +45,8 @@ Figure is launching Index, the world’s largest and most diverse physical datas
 
 ## Topics
 
+![[topics/Concept/Data Pipeline]]
+
 ![[topics/Platform/Index]]
 
 ![[topics/Model/Helix]]
@@ -51,5 +54,3 @@ Figure is launching Index, the world’s largest and most diverse physical datas
 ![[topics/Tool/Creator Network]]
 
 ![[topics/Concept/Robot Training Dataset]]
-
-![[topics/Concept/Data Pipeline]]

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-03'
 link: https://docs.bodo.ai/latest/quick_start/quickstart_local_python/
 read_priority: 0
 relevance: 4

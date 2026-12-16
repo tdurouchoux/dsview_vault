@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-13'
 link: https://cookbook.openai.com/examples/evaluation/how_to_eval_abstractive_summarization
 read_priority: 0
 relevance: 0

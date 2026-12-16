@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-04'
 link: https://blog.modelcontextprotocol.io/posts/2025-11-25-first-mcp-anniversary/
 read_priority: 0
 relevance: 4

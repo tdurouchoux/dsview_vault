@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-03-14'
 link: https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-14'
 link: https://github.com/koaning/flowshow
 read_priority: 0
 relevance: 2

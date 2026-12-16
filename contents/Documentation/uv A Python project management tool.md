@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-14'
 link: https://docs.astral.sh/uv/guides/projects/
 read_priority: 1
 relevance: 0

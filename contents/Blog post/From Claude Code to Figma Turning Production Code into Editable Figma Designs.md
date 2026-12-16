@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-04'
 link: https://www.figma.com/blog/introducing-claude-code-to-figma/
 read_priority: 2
 relevance: 0

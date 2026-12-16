@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-01'
 link: https://deepmind.google/discover/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/
 read_priority: 0
 relevance: 5

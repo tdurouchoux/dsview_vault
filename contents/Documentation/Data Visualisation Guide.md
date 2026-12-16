@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-05-23'
 link: https://data.europa.eu/apps/data-visualisation-guide/
 read_priority: 2
 relevance: 0

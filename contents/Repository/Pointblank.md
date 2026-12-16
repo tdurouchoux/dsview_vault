@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-04'
 link: https://posit-dev.github.io/pointblank/
 read_priority: 4
 relevance: 0

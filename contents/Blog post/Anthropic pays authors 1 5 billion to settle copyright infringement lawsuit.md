@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-19'
 link: https://www.npr.org/2025/09/05/nx-s1-5529404/anthropic-settlement-authors-copyright-ai
 read_priority: 0
 relevance: 4

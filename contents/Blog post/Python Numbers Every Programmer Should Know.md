@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-24'
 link: https://mkennedy.codes/posts/python-numbers-every-programmer-should-know/
 read_priority: 2
 relevance: 0

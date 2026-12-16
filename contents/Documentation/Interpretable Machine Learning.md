@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-09'
 link: https://christophm.github.io/interpretable-ml-book/
 read_priority: 5
 relevance: 0
@@ -45,6 +46,14 @@ This book is a comprehensive guide to making black box machine learning models e
 
 ## Topics
 
+![[topics/Concept/SHAP]]
+
+![[topics/Concept/Permutation Feature Importance]]
+
+![[topics/Concept/Logistic Regression]]
+
+![[topics/Concept/Linear Regression]]
+
 ![[topics/Concept/Interpretable Machine Learning]]
 
 ![[topics/Concept/Model Agnostic Methods]]
@@ -56,11 +65,3 @@ This book is a comprehensive guide to making black box machine learning models e
 ![[topics/Concept/Decision Tree]]
 
 ![[topics/Concept/LIME]]
-
-![[topics/Concept/SHAP]]
-
-![[topics/Concept/Permutation Feature Importance]]
-
-![[topics/Concept/Linear Regression]]
-
-![[topics/Concept/Logistic Regression]]

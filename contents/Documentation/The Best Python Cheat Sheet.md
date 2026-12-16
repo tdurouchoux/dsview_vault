@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-10'
 link: https://kieranholland.com/best-python-cheat-sheet/
 read_priority: 1
 relevance: 0

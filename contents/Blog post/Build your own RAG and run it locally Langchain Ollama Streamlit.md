@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-01-11'
 link: https://blog.duy-huynh.com/build-your-own-rag-and-run-them-locally/
 read_priority: 1
 relevance: 0

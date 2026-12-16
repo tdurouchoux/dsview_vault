@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-15'
 link: https://gdsl-ul.github.io/gds/
 read_priority: 3
 relevance: 0

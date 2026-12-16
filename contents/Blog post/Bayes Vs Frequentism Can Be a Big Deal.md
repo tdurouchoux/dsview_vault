@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-19'
 link: https://www.geteppo.com/blog/bayes-vs-frequentism-can-be-a-big-deal
 read_priority: 5
 relevance: 0

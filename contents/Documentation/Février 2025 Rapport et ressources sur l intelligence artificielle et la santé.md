@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-14'
 link: https://sante.gouv.fr/IMG/pdf/etat_des_lieux_ia_en_sante.pdf
 read_priority: 3
 relevance: 0

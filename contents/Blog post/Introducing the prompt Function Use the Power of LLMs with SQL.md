@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-18'
 link: https://motherduck.com/blog/sql-llm-prompt-function-gpt-models/
 read_priority: 3
 relevance: 0

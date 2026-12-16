@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-08-24'
 link: https://www.quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731/
 read_priority: 4
 relevance: 0
@@ -48,17 +49,17 @@ The debate over whether AI truly "reasons" or merely mimics reasoning through st
 
 ## Topics
 
-![[topics/Concept/Reasoning Models]]
+![[topics/Concept/Chain of Thought CoT]]
+
+![[topics/Concept/Inference Horizon]]
 
 ![[topics/Model/o1]]
 
+![[topics/Concept/Reasoning Models]]
+
 ![[topics/Library/Lean]]
 
-![[topics/Concept/Chain of Thought CoT]]
-
 ![[topics/Concept/Wishful Mnemonics]]
-
-![[topics/Concept/Inference Horizon]]
 
 ![[topics/Concept/Approximate Retrieval]]
 

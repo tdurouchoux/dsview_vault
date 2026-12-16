@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-12-15'
 link: https://stability.ai/blog/stable-diffusion-v2-release
 read_priority: 1
 relevance: 0

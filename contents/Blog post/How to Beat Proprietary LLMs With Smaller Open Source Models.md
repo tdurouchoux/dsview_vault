@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-05'
 link: https://www.aidancooper.co.uk/how-to-beat-proprietary-llms/
 read_priority: 1
 relevance: 0

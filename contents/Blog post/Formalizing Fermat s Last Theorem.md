@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-26'
 link: https://www.anthropic.com/research/formalizing-fermats-last-theorem
 read_priority: 0
 relevance: 5
@@ -60,6 +61,10 @@ Claude autonomously produced the first complete, computer-verified formal proof 
 
 ## Topics
 
+![[topics/Model/Claude]]
+
+![[topics/Library/Lean]]
+
 ![[topics/Platform/Prove2Me]]
 
 ![[topics/Concept/Autoformalization]]
@@ -67,7 +72,3 @@ Claude autonomously produced the first complete, computer-verified formal proof 
 ![[topics/Concept/Formal mathematics]]
 
 ![[topics/Library/Mathlib]]
-
-![[topics/Library/Lean]]
-
-![[topics/Model/Claude]]

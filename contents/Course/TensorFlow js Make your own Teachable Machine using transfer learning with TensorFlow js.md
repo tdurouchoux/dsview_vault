@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-21'
 link: https://codelabs.developers.google.com/tensorflowjs-transfer-learning-teachable-machine
 read_priority: 1
 relevance: 0

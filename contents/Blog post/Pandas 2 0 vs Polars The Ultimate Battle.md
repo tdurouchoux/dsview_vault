@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-05'
 link: https://readmedium.com/https://medium.com/cuenex/pandas-2-0-vs-polars-the-ultimate-battle-a378eb75d6d1
 read_priority: 1
 relevance: 0

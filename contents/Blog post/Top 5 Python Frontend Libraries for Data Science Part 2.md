@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-10'
 link: https://python.plainenglish.io/top-5-python-frontend-libraries-for-data-science-part-2-4d07a48d2fde
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-25'
 link: https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills
 read_priority: 0
 relevance: 5

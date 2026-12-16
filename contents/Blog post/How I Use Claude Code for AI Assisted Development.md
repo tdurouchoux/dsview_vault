@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-15'
 link: https://boristane.com/blog/how-i-use-claude-code/
 read_priority: 0
 relevance: 5

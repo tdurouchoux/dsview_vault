@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-23'
 link: https://www.deeplearning.ai/the-batch/noir-a-system-to-control-robots-via-electroencephalogram-for-everyday-tasks/
 read_priority: 1
 relevance: 0

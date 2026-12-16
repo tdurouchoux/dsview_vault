@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-28'
 link: https://www.evanlin.ca/writing/exploring-attnres
 read_priority: 3
 relevance: 0

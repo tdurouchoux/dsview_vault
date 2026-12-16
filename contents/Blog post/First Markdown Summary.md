@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-13'
 link: https://www.mattturck.com/mad2025
 read_priority: 5
 relevance: 0

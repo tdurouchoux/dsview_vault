@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-26'
 link: https://www.worldlabs.ai/blog/atlas
 read_priority: 0
 relevance: 4
@@ -48,13 +49,13 @@ Atlas is a new omni world model for spatial intelligence that natively operates 
 
 ## Topics
 
+![[topics/Concept/World Models]]
+
 ![[topics/Model/Atlas]]
 
 ![[topics/Platform/World Labs]]
 
 ![[topics/Concept/Spatial Intelligence]]
-
-![[topics/Concept/World Models]]
 
 ![[topics/Concept/Multimodal Autoregressive Diffusion Transformer]]
 

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-26'
 link: https://www.langchain.com/blog/the-anatomy-of-an-agent-harness
 read_priority: 0
 relevance: 5

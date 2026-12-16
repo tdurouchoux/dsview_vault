@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-05-25'
 link: https://readmedium.com/https://towardsdatascience.com/top-data-science-and-machine-learning-books-to-read-in-2023-5a0a82876f0
 read_priority: 1
 relevance: 0

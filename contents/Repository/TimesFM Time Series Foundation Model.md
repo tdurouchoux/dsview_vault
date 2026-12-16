@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-29'
 link: https://github.com/google-research/timesfm
 read_priority: 4
 relevance: 0

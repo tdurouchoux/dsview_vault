@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-08'
 link: https://mistral.ai/news/mistral-medium-3
 read_priority: 2
 relevance: 0

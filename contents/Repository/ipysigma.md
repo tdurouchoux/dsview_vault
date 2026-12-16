@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-18'
 link: https://github.com/medialab/ipysigma
 read_priority: 0
 relevance: 3
@@ -61,20 +62,20 @@ ipysigma is a Jupyter widget for rendering interactive networks using sigma.js a
 
 ## Topics
 
-![[topics/Library/ipysigma]]
-
-![[topics/Library/sigma js]]
-
-![[topics/Library/graphology]]
-
 ![[topics/Library/NetworkX]]
-
-![[topics/Library/igraph]]
-
-![[topics/Library/pelote]]
-
-![[topics/Model/Louvain algorithm]]
 
 ![[topics/Concept/Interactive Visualization]]
 
+![[topics/Library/pelote]]
+
+![[topics/Library/ipysigma]]
+
+![[topics/Library/graphology]]
+
+![[topics/Library/igraph]]
+
+![[topics/Library/sigma js]]
+
 ![[topics/Concept/Visual variables in graph rendering]]
+
+![[topics/Model/Louvain algorithm]]

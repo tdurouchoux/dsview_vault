@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-12-01'
 link: https://openai.com/fr-FR/index/coordinated-disclosure-of-critical-vulnerabilities/
 read_priority: 3
 relevance: 0
@@ -63,16 +64,16 @@ OpenAI’s *Patch the Planet* initiative coordinated a global response to critic
 
 ## Topics
 
-![[topics/Platform/Daybreak]]
-
-![[topics/Model/GPT 5]]
+![[topics/Concept/Secure by design practices]]
 
 ![[topics/Concept/Vulnerability disclosure processes]]
 
-![[topics/Concept/Secure by design practices]]
+![[topics/Model/GPT 5]]
+
+![[topics/Tool/Codex]]
+
+![[topics/Platform/Daybreak]]
 
 ![[topics/Concept/Memory Safe Languages]]
 
 ![[topics/Concept/Formal Verification]]
-
-![[topics/Tool/Codex]]

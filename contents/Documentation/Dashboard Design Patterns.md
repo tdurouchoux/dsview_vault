@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-11-17'
 link: https://dashboarddesignpatterns.github.io/
 read_priority: 1
 relevance: 0

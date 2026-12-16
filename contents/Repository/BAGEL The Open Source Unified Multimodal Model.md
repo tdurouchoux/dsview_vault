@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-28'
 link: https://bagel-ai.org/
 read_priority: 3
 relevance: 0

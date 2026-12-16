@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-07-10'
 link: https://readmedium.com/https://towardsdatascience.com/automl-with-autogluon-transform-your-ml-workflow-with-just-four-lines-of-code-1d4b593be129
 read_priority: 1
 relevance: 0

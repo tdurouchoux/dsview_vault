@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-06'
 link: https://mistral.ai/news/shieldstral/
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-06'
 link: https://learn.microsoft.com/en-us/agent-framework/overview/
 read_priority: 0
 relevance: 5

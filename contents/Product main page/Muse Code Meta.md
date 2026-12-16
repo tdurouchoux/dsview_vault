@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-03'
 link: https://developer.meta.com/ai/products/muse-code/
 read_priority: 0
 relevance: 3

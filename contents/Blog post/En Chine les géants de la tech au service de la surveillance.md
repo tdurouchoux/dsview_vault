@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-10-13'
 link: https://www.lemonde.fr/international/article/2022/10/12/en-chine-les-geants-de-la-tech-au-service-de-la-surveillance_6145391_3210.html
 read_priority: 1
 relevance: 0

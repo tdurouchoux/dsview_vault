@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-29'
 link: https://hatchet.run/blog/postgres-survival-guide
 read_priority: 0
 relevance: 4

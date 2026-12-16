@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-07-03'
 link: https://readmedium.com/en/why-you-currently-do-not-need-deep-learning-for-time-series-forecasting-0de57f2bc0ed
 read_priority: 1
 relevance: 0

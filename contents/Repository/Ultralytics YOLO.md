@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-01'
 link: https://github.com/ultralytics/ultralytics
 read_priority: 2
 relevance: 0

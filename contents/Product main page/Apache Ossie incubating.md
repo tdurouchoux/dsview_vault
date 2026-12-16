@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-30'
 link: https://ossie.apache.org/
 read_priority: 0
 relevance: 4
@@ -47,8 +48,8 @@ Apache Ossie (incubating) is an open-source, vendor-neutral standard for semanti
 
 ## Topics
 
-![[topics/Platform/Apache Ossie]]
-
 ![[topics/Concept/Semantic Layer]]
+
+![[topics/Platform/Apache Ossie]]
 
 ![[topics/Concept/YAML Configuration]]

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-20'
 link: https://roost.tools/
 read_priority: 0
 relevance: 4

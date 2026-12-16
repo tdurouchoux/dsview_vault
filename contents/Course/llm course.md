@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-01-04'
 link: https://github.com/mlabonne/llm-course
 read_priority: 0
 relevance: 4

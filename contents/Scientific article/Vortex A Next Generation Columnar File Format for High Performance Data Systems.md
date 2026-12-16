@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-29'
 link: https://youtube.com/watch?v=zyn_T5uragA&is=sXze75w7_csHTmxT
 read_priority: 0
 relevance: 5
@@ -74,22 +75,22 @@ Vortex is a new, highly extensible, open-source columnar file format designed fo
 
 ## Topics
 
-![[topics/Library/DataFusion]]
+![[topics/Library/DuckDB]]
+
+![[topics/Concept/Columnar Storage and Processing]]
+
+![[topics/Library/Apache Arrow]]
 
 ![[topics/Concept/Parquet]]
 
-![[topics/Model/FastLanes]]
+![[topics/Platform/Apache Iceberg]]
 
-![[topics/Concept/Columnar Storage and Processing]]
+![[topics/Tool/Vortex]]
+
+![[topics/Library/DataFusion]]
+
+![[topics/Model/FastLanes]]
 
 ![[topics/Concept/GPU Accelerated Data Processing]]
 
 ![[topics/Concept/Extensible File Formats]]
-
-![[topics/Tool/Vortex]]
-
-![[topics/Library/DuckDB]]
-
-![[topics/Library/Apache Arrow]]
-
-![[topics/Platform/Apache Iceberg]]

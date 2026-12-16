@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-31'
 link: https://opengeoai.org/
 read_priority: 0
 relevance: 5

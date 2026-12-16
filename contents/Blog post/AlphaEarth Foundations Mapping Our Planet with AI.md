@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-17'
 link: https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/
 read_priority: 4
 relevance: 0

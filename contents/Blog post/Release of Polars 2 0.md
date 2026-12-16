@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-10-15'
 link: https://pola.rs/posts/release-polars-2/
 read_priority: 0
 relevance: 5
@@ -45,18 +46,18 @@ Polars 2.0 introduces major performance improvements, first-class SQL support, o
 
 ## Topics
 
+![[topics/Library/DuckDB]]
+
+![[topics/Library/Polars]]
+
 ![[topics/Concept/TPC H Benchmark]]
+
+![[topics/Concept/TPC DS]]
+
+![[topics/Library/DataFusion]]
+
+![[topics/Model/Streaming Engine]]
 
 ![[topics/Concept/Out of core processing]]
 
 ![[topics/Concept/Map dtype]]
-
-![[topics/Library/Polars]]
-
-![[topics/Library/DuckDB]]
-
-![[topics/Library/DataFusion]]
-
-![[topics/Concept/TPC DS]]
-
-![[topics/Model/Streaming Engine]]

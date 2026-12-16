@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-01'
 link: https://tryolabs.com/blog/top-python-libraries-2024
 read_priority: 1
 relevance: 0

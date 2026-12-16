@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-26'
 link: https://ducklake.select/2026/04/13/ducklake-10/
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-10-13'
 link: https://anchor.fm/datascicareer/episodes/Oops--Were-Both-Unemployed-e1omfgf
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-04'
 link: https://github.com/firecrawl/pdf-inspector
 read_priority: 0
 relevance: 5

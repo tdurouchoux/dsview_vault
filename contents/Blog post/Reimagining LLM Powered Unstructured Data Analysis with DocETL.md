@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-02'
 link: https://data-people-group.github.io/blogs/2024/09/24/docetl/
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-04'
 link: https://www.iamtk.co/mastering-pytorch-from-linear-regression-to-computer-vision
 read_priority: 5
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-30'
 link: https://github.com/SigNoz/signoz
 read_priority: 0
 relevance: 4
@@ -55,18 +56,18 @@ SigNoz is an open-source, OpenTelemetry-native observability platform that unifi
 
 ## Topics
 
-![[topics/Platform/SigNoz]]
-
-![[topics/Concept/Observability in AI Systems]]
+![[topics/Concept/Model Context Protocol MCP]]
 
 ![[topics/Concept/Distributed Tracing]]
 
-![[topics/Concept/Trace Funnels]]
-
 ![[topics/Concept/OpenTelemetry]]
 
-![[topics/Tool/Prometheus]]
+![[topics/Concept/Observability in AI Systems]]
 
 ![[topics/Platform/Kubernetes]]
 
-![[topics/Concept/Model Context Protocol MCP]]
+![[topics/Tool/Prometheus]]
+
+![[topics/Platform/SigNoz]]
+
+![[topics/Concept/Trace Funnels]]

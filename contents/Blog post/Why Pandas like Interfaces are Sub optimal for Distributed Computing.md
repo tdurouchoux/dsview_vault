@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-25'
 link: https://readmedium.com/https://towardsdatascience.com/why-pandas-like-interfaces-are-sub-optimal-for-distributed-computing-322dacbce43
 read_priority: 3
 relevance: 0

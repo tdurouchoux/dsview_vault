@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-19'
 link: https://import-balance.org/blog/2023/01/09/bringing-balance-to-your-data/
 read_priority: 1
 relevance: 0

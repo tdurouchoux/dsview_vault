@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-22'
 link: https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/
 read_priority: 0
 relevance: 5

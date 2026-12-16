@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-16'
 link: https://cnil-genmod.hf.space/static/notice/notice.pdf
 read_priority: 2
 relevance: 0

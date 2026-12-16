@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-10-12'
 link: https://www.jpmorgan.com/technology/technology-blog/evolution-of-data-mesh-architecture
 read_priority: 1
 relevance: 0

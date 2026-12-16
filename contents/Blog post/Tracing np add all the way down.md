@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-27'
 link: https://blog.veitheller.de/numpy.html
 read_priority: 4
 relevance: 0
@@ -51,6 +52,8 @@ np.add(a, b) is a deceptively simple call that triggers a deep, optimized machin
 
 ## Topics
 
+![[topics/Library/NumPy]]
+
 ![[topics/Concept/Universal Function ufunc]]
 
 ![[topics/Concept/Type Promotion and Dispatch]]
@@ -64,5 +67,3 @@ np.add(a, b) is a deceptively simple call that triggers a deep, optimized machin
 ![[topics/Concept/ArrayMethod]]
 
 ![[topics/Concept/CPU Dispatch]]
-
-![[topics/Library/NumPy]]

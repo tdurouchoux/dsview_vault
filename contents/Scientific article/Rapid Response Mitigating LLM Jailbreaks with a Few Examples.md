@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-18'
 link: https://arxiv.org/pdf/2411.07494
 read_priority: 3
 relevance: 0

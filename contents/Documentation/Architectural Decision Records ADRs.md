@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-16'
 link: https://adr.github.io/
 read_priority: 0
 relevance: 4

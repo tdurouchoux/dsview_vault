@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-21'
 link: https://www.blueshoe.io/blog/python-rust-pyo3/
 read_priority: 4
 relevance: 0

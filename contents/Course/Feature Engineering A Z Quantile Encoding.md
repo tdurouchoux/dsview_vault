@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-03-14'
 link: https://feaz-book.com/categorical-quantile
 read_priority: 1
 relevance: 0

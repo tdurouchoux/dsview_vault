@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-13'
 link: https://huggingface.co/blog/not-lain/kv-caching
 read_priority: 0
 relevance: 3
@@ -50,10 +51,10 @@ KV caching is a technique that speeds up transformer inference by reusing past a
 
 ## Topics
 
-![[topics/Concept/KV Caching]]
-
 ![[topics/Model/SmolLM2]]
 
-![[topics/Library/PyTorch]]
+![[topics/Concept/KV Caching]]
 
 ![[topics/Library/Transformers]]
+
+![[topics/Library/PyTorch]]

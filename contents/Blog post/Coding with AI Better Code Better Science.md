@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-04'
 link: https://bettercodebetterscience.github.io/book/ai-coding-assistants/
 read_priority: 5
 relevance: 0

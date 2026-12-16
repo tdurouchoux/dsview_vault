@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-20'
 link: https://www.distributedthoughts.org/will-i-make-it-to-the-restaurant-before-the-soup-dumplings-get-cold-and-other-problems-in-machine-learning/
 read_priority: 0
 relevance: 4

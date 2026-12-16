@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-22'
 link: https://code.visualstudio.com/blogs/2025/05/19/openSourceAIEditor
 read_priority: 0
 relevance: 2

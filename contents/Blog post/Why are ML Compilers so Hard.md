@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-01'
 link: https://petewarden.com/2021/12/24/why-are-ml-compilers-so-hard/
 read_priority: 4
 relevance: 0

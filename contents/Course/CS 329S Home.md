@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-09-15'
 link: https://stanford-cs329s.github.io/
 read_priority: 1
 relevance: 0

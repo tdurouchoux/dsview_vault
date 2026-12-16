@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-25'
 link: https://soda-inria.github.io/hazardous/
 read_priority: 3
 relevance: 0

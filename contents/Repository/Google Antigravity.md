@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-12-09'
 link: https://antigravity.google/blog/introducing-google-antigravity
 read_priority: 2
 relevance: 0

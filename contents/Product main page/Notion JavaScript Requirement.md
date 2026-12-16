@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-28'
 link: https://contrastive-lm.notion.site/
 read_priority: 5
 relevance: 0

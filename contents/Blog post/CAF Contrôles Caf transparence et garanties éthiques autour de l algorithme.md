@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-01'
 link: https://www.caf.fr/professionnels/actualites/controles-caf-transparence-et-garanties-ethiques-autour-de-l-algorithme
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-21'
 link: https://blog.lmarena.ai/blog/2025/search-arena/
 read_priority: 3
 relevance: 0

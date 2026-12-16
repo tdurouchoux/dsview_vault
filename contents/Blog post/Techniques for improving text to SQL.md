@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-21'
 link: https://cloud.google.com/blog/products/databases/techniques-for-improving-text-to-sql
 read_priority: 2
 relevance: 0

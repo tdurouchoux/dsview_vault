@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-27'
 link: https://knap.md/
 read_priority: 0
 relevance: 4
@@ -41,6 +42,6 @@ Knap is a lightweight template language for converting structured data into Mark
 
 ## Topics
 
-![[topics/Library/Knap]]
-
 ![[topics/Tool/Obsidian]]
+
+![[topics/Library/Knap]]

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-11-23'
 link: https://mazzzystar.github.io/2023/11/16/ai-girlfriend-product/
 read_priority: 1
 relevance: 0

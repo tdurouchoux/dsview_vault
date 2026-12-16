@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-17'
 link: https://github.blog/changelog/2025-07-23-github-spark-in-public-preview-for-copilot-pro-subscribers/
 read_priority: 0
 relevance: 4

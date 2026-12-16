@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-15'
 link: https://www.anthropic.com/research/redesigning-source-control
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-16'
 link: https://github.com/karpathy/nanochat
 read_priority: 0
 relevance: 5

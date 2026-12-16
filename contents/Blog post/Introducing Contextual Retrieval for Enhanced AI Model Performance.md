@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-30'
 link: https://www.anthropic.com/news/contextual-retrieval
 read_priority: 3
 relevance: 0

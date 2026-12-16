@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-07'
 link: https://www.pinecone.io/learn/series/langchain/
 read_priority: 4
 relevance: 0

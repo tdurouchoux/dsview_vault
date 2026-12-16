@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://blog.google/technology/google-labs/video-image-generation-update-december-2024/
 read_priority: 2
 relevance: 0

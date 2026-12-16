@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-19'
 link: https://www.youtube.com/watch
 read_priority: 1
 relevance: 0

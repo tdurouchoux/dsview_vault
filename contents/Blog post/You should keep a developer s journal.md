@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-03-25'
 link: https://stackoverflow.blog/2024/12/24/you-should-keep-a-developer-s-journal/
 read_priority: 0
 relevance: 4

@@ -1,4 +1,5 @@
 ---
+date: '2026-05-22'
 type: Platform
 ---
 

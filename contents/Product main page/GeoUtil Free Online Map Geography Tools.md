@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-15'
 link: https://geoutil.com/
 read_priority: 0
 relevance: 3

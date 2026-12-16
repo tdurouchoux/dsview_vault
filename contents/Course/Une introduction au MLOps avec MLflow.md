@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-10-05'
 link: https://inseefrlab.github.io/formation-mlops/slides/fr/index.html
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-10'
 link: https://erikbern.com/2024/04/07/predicting-solar-eclipses-with-python.html
 read_priority: 1
 relevance: 0

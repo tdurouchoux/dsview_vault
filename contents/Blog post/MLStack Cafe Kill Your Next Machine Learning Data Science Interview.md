@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-09-29'
 link: https://www.mlstack.cafe/interview-questions/k-nearest-neighbors
 read_priority: 1
 relevance: 0

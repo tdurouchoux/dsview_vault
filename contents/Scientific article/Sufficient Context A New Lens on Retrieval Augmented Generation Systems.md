@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-30'
 link: https://arxiv.org/pdf/2411.06037
 read_priority: 5
 relevance: 0

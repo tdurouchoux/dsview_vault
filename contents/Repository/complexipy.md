@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-31'
 link: https://rohaquinlop.github.io/complexipy/
 read_priority: 0
 relevance: 4

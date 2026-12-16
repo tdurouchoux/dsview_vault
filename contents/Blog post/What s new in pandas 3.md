@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-03'
 link: https://datapythonista.me/blog/whats-new-in-pandas-3
 read_priority: 0
 relevance: 4

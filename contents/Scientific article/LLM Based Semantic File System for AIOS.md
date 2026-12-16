@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-04'
 link: https://arxiv.org/pdf/2410.11843
 read_priority: 5
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-03-14'
 link: https://blog.google/technology/developers/gemma-open-models/
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-18'
 link: https://www.youtube.com/watch?v=xL6Y0dpXEwc
 read_priority: 4
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-17'
 link: https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
 read_priority: 5
 relevance: 0

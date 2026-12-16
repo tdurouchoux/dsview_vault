@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-12-09'
 link: https://duckdb.org/2026/10/21/announcing-duckdb-200
 read_priority: 0
 relevance: 4
@@ -52,11 +53,15 @@ DuckDB 2.0.0 LTS "Cinnamon Teal" is a major feature release introducing server m
 
 ## Topics
 
+![[topics/Library/DuckDB]]
+
+![[topics/Tool/DuckLake]]
+
+![[topics/Concept/Variant Data Type]]
+
 ![[topics/Platform/Quack protocol]]
 
 ![[topics/Concept/Asynchronous I O]]
-
-![[topics/Concept/Variant Data Type]]
 
 ![[topics/Concept/Agent mode]]
 
@@ -67,7 +72,3 @@ DuckDB 2.0.0 LTS "Cinnamon Teal" is a major feature release introducing server m
 ![[topics/Library/Iceberg extension]]
 
 ![[topics/Concept/SQL dialect additions]]
-
-![[topics/Library/DuckDB]]
-
-![[topics/Tool/DuckLake]]

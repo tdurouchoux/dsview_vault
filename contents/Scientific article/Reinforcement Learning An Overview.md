@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://arxiv.org/abs/2412.05265
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-04'
 link: https://github.com/mathesar-foundation/mathesar
 read_priority: 3
 relevance: 0

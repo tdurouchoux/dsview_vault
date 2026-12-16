@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://explosion.ai/blog/pdfs-nlp-structured-data
 read_priority: 5
 relevance: 0

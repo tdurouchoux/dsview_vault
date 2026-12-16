@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-07'
 link: https://eugeneyan.com//writing/conf-lessons/
 read_priority: 1
 relevance: 0

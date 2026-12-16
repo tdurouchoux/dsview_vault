@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-18'
 link: https://skills.sh/
 read_priority: 0
 relevance: 5

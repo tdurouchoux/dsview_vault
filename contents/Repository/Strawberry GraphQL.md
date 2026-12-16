@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-11'
 link: https://strawberry.rocks/
 read_priority: 0
 relevance: 4

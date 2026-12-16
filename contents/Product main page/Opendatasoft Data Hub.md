@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-10'
 link: https://data.opendatasoft.com/explore/
 read_priority: 1
 relevance: 0

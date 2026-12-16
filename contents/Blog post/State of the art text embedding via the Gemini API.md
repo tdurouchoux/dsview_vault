@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-11'
 link: https://developers.googleblog.com/en/gemini-embedding-text-model-now-available-gemini-api/
 read_priority: 2
 relevance: 0

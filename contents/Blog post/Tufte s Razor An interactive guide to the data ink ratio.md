@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-10-15'
 link: https://tuftesrazor.scienceux.org/
 read_priority: 0
 relevance: 2

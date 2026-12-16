@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-11-30'
 link: https://pub.aimind.so/statistical-concepts-that-every-data-scientist-should-know-478b90a997ad
 read_priority: 1
 relevance: 0

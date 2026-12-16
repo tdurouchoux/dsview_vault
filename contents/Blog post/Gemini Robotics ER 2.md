@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-04'
 link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/
 read_priority: 0
 relevance: 5

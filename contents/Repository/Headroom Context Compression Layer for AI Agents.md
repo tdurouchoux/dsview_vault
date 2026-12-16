@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-22'
 link: https://github.com/headroomlabs-ai/headroom
 read_priority: 0
 relevance: 5

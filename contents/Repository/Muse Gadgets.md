@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-12-13'
 link: https://github.com/facebookincubator/muse-gadget-sdk
 read_priority: 0
 relevance: 4

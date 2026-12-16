@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-10-13'
 link: https://jalammar.github.io/illustrated-stable-diffusion/
 read_priority: 1
 relevance: 0

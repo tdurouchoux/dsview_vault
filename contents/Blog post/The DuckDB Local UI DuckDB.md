@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-12'
 link: https://duckdb.org/2025/03/12/duckdb-ui.html
 read_priority: 5
 relevance: 0

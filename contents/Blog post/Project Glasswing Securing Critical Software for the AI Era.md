@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-08'
 link: https://www.anthropic.com/glasswing
 read_priority: 0
 relevance: 5

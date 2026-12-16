@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-07-29'
 link: https://globaloilnetwork.staffinganalytics.io/
 read_priority: 4
 relevance: 0

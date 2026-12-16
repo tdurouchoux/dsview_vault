@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-10'
 link: https://blog.langchain.dev/exploring-prompt-optimization/
 read_priority: 5
 relevance: 0

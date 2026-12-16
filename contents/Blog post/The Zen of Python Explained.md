@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-21'
 link: https://inventwithpython.com/blog/2018/08/17/the-zen-of-python-explained/
 read_priority: 1
 relevance: 0

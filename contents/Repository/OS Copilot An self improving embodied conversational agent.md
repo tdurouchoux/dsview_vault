@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-22'
 link: https://github.com/OS-Copilot/FRIDAY
 read_priority: 1
 relevance: 0

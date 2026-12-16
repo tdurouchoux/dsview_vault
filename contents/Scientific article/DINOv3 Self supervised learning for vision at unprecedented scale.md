@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-17'
 link: https://ai.meta.com/blog/dinov3-self-supervised-vision-model/
 read_priority: 5
 relevance: 0

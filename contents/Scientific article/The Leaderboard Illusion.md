@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-03'
 link: https://arxiv.org/pdf/2504.20879
 read_priority: 3
 relevance: 0

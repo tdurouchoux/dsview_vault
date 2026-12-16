@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-26'
 link: https://github.com/imthenachoman/How-To-Secure-A-Linux-Server
 read_priority: 2
 relevance: 0

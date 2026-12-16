@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-23'
 link: https://www.anthropic.com/news/3-5-models-and-computer-use
 read_priority: 2
 relevance: 0

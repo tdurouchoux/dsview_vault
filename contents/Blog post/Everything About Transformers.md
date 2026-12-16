@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-16'
 link: https://www.krupadave.com/articles/everything-about-transformers
 read_priority: 4
 relevance: 0

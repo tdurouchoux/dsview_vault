@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-05'
 link: https://readmedium.com/https://towardsdatascience.com/environmental-implications-of-the-ai-boom-279300a24184
 read_priority: 1
 relevance: 0

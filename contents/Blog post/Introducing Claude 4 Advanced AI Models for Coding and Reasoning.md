@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-26'
 link: https://www.anthropic.com/news/claude-4
 read_priority: 2
 relevance: 0

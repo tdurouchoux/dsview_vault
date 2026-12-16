@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-25'
 link: https://minimaxir.com/2025/02/embeddings-parquet/
 read_priority: 3
 relevance: 0

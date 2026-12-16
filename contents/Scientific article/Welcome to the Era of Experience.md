@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-22'
 link: https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf
 read_priority: 4
 relevance: 0

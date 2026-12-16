@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-25'
 link: https://github.com/deepseek-ai/DeepSeek-OCR/
 read_priority: 0
 relevance: 5

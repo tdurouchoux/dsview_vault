@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-02-01'
 link: https://www.lemagit.fr/etude/Open-Data-et-IA-la-SNCF-prend-son-billet-pour-MCP
 read_priority: 5
 relevance: 0

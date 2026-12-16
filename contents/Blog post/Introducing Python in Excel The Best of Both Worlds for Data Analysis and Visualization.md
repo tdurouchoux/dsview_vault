@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-21'
 link: https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-python-in-excel-the-best-of-both-worlds-for-data/ba-p/3905482
 read_priority: 1
 relevance: 0

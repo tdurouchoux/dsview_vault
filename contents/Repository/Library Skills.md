@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-26'
 link: https://library-skills.io/
 read_priority: 0
 relevance: 4

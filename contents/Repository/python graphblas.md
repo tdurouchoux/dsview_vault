@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-11'
 link: https://github.com/python-graphblas/python-graphblas
 read_priority: 0
 relevance: 4
@@ -55,6 +56,14 @@ python-graphblas is a Python library that provides high-performance sparse linea
 
 ## Topics
 
+![[topics/Library/Matplotlib]]
+
+![[topics/Library/Pandas]]
+
+![[topics/Library/SciPy]]
+
+![[topics/Library/NetworkX]]
+
 ![[topics/Library/python graphblas]]
 
 ![[topics/Library/SuiteSparse GraphBLAS]]
@@ -62,11 +71,3 @@ python-graphblas is a Python library that provides high-performance sparse linea
 ![[topics/Library/graphblas algorithms]]
 
 ![[topics/Concept/GraphBLAS]]
-
-![[topics/Library/NetworkX]]
-
-![[topics/Library/SciPy]]
-
-![[topics/Library/Pandas]]
-
-![[topics/Library/Matplotlib]]

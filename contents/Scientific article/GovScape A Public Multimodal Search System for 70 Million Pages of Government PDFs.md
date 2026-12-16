@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-04'
 link: https://arxiv.org/abs/2511.11010
 read_priority: 0
 relevance: 3

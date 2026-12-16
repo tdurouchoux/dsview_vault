@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-15'
 link: https://mistral.ai/news/mistral-ocr-3
 read_priority: 0
 relevance: 4

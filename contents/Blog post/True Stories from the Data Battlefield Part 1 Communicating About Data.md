@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-15'
 link: https://methodmatters.github.io/true-stories-part-1/
 read_priority: 0
 relevance: 3

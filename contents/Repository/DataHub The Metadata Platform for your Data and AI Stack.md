@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-20'
 link: https://github.com/datahub-project/datahub
 read_priority: 0
 relevance: 5

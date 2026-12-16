@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-30'
 link: https://mistral.ai/news/codestral-embed
 read_priority: 0
 relevance: 4

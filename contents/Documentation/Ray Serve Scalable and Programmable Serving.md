@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-07'
 link: https://docs.ray.io/en/latest/serve/index.html
 read_priority: 0
 relevance: 5

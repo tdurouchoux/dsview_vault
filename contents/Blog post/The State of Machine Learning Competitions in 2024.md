@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-04'
 link: https://mlcontests.com/state-of-machine-learning-competitions-2024/
 read_priority: 4
 relevance: 0

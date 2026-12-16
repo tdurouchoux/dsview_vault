@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-20'
 link: https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf
 read_priority: 4
 relevance: 0

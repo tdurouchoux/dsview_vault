@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-31'
 link: https://github.com/toon-format/toon
 read_priority: 0
 relevance: 4

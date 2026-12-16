@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-12'
 link: https://github.com/Sinaptik-AI/pandas-ai
 read_priority: 0
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-06'
 link: https://openclaw.ai/
 read_priority: 0
 relevance: 5

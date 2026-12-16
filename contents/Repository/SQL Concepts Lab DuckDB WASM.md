@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-23'
 link: https://oluies.github.io/sql-concepts-lab/
 read_priority: 0
 relevance: 4

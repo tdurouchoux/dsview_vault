@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-07'
 link: https://huggingface.co/blog/hf-skills-training-codex
 read_priority: 3
 relevance: 0

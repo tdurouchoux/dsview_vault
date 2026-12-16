@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-18'
 link: https://huggingface.co/spaces/hf-audio/open_asr_leaderboard
 read_priority: 0
 relevance: 3

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-17'
 link: https://github.com/google-ai-edge/LiteRT-LM
 read_priority: 0
 relevance: 4

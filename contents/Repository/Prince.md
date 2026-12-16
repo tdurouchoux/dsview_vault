@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-14'
 link: https://maxhalford.github.io/prince/
 read_priority: 0
 relevance: 5

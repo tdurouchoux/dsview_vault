@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-26'
 link: https://pola.rs/posts/announcing-polars-2/
 read_priority: 0
 relevance: 4
@@ -43,6 +44,10 @@ Polars 2.0 release candidate introduces major defaults and API improvements, foc
 
 ## Topics
 
+![[topics/Library/Polars]]
+
+![[topics/Concept/LazyFrame]]
+
 ![[topics/Model/Streaming Engine]]
 
 ![[topics/Concept/Strict Type Handling]]
@@ -52,7 +57,3 @@ Polars 2.0 release candidate introduces major defaults and API improvements, foc
 ![[topics/Concept/Out of core processing]]
 
 ![[topics/Concept/IO Plugin Design]]
-
-![[topics/Library/Polars]]
-
-![[topics/Concept/LazyFrame]]

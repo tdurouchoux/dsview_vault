@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-26'
 link: https://www.vldb.org/pvldb/vol19/p4953-fernandez-moctezuma.pdf
 read_priority: 5
 relevance: 0
@@ -59,22 +60,22 @@ The Dataflow Model paper's retrospective reveals that its core principles (event
 
 ## Topics
 
+![[topics/Platform/Apache Beam]]
+
+![[topics/Concept/Materialized View]]
+
+![[topics/Concept/Incremental Data Processing]]
+
+![[topics/Tool/Apache Flink]]
+
 ![[topics/Model/Dataflow Model]]
 
 ![[topics/Concept/Event Time]]
 
 ![[topics/Concept/Watermarks]]
 
-![[topics/Concept/Materialized View]]
-
-![[topics/Concept/Incremental Data Processing]]
-
 ![[topics/Platform/Google Cloud Dataflow]]
 
 ![[topics/Concept/Streams and Tables Duality]]
 
 ![[topics/Concept/Declared Constraints on Change]]
-
-![[topics/Tool/Apache Flink]]
-
-![[topics/Platform/Apache Beam]]

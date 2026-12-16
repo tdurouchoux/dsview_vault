@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-21'
 link: https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-15'
 link: https://www.freecodecamp.org/news/python-debugging-handbook/
 read_priority: 1
 relevance: 0

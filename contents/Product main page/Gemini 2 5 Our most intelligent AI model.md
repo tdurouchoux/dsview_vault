@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-30'
 link: https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/
 read_priority: 2
 relevance: 0

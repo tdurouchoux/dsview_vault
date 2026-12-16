@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-01-08'
 link: https://arxiv.org/pdf/2412.20512
 read_priority: 3
 relevance: 0

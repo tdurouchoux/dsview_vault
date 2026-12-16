@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-17'
 link: https://deepmind.google/discover/blog/exploring-the-context-of-online-images-with-backstory/
 read_priority: 0
 relevance: 4

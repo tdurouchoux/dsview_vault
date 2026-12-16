@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-24'
 link: https://www.alliancy.fr/dix-ans-apres-lopen-data-la-republique-numerique-entre-en-age-de-raison
 read_priority: 0
 relevance: 2

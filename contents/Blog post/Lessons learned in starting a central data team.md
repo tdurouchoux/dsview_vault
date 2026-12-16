@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-03'
 link: https://www.mta.info/article/lessons-learned-starting-central-data-team
 read_priority: 0
 relevance: 3

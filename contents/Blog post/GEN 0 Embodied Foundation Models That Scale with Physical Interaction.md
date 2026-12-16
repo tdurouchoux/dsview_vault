@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-26'
 link: https://generalistai.com/blog/nov-04-2025-GEN-0
 read_priority: 0
 relevance: 5

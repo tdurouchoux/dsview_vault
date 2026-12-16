@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-17'
 link: https://www.vie-publique.fr/questions-reponses/292157-ai-act-le-reglement-europeen-sur-lintelligence-artificielle-ia
 read_priority: 5
 relevance: 0

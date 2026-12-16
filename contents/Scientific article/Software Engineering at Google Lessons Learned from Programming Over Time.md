@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-08-31'
 link: https://jinwoongkim.net/images/software-engineering-at-google-lessons-learned-from-programming-over-time-1nbsped-1492082791-9781492082798_compress.pdf
 read_priority: 5
 relevance: 0
@@ -57,6 +58,8 @@ Software Engineering at Google by Titus Winters, Tom Manshreck, and Hyrum Wright
 
 ## Topics
 
+![[topics/Platform/Forge]]
+
 ![[topics/Platform/Google s Monorepo]]
 
 ![[topics/Tool/Piper]]
@@ -74,5 +77,3 @@ Software Engineering at Google by Titus Winters, Tom Manshreck, and Hyrum Wright
 ![[topics/Concept/Hyrum s Law]]
 
 ![[topics/Concept/Large Scale Changes LSCs]]
-
-![[topics/Platform/Forge]]

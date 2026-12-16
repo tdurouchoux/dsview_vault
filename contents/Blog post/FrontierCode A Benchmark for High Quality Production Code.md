@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-10'
 link: https://cognition.ai/blog/frontier-code
 read_priority: 0
 relevance: 4

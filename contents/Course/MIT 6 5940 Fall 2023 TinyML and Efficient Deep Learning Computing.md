@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-28'
 link: https://hanlab.mit.edu/courses/2023-fall-65940
 read_priority: 1
 relevance: 0

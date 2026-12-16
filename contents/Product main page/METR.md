@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-13'
 link: https://metr.org/
 read_priority: 0
 relevance: 5
@@ -53,20 +54,20 @@ METR is a research nonprofit that scientifically evaluates AI systems' capabilit
 
 ## Topics
 
+![[topics/Concept/AI Safety]]
+
+![[topics/Model/Claude]]
+
+![[topics/Model/DeepSeek R1]]
+
+![[topics/Concept/AI Risk Management Framework]]
+
+![[topics/Model/GPT 5]]
+
 ![[topics/Platform/Hawk]]
 
 ![[topics/Dataset/MALT]]
 
-![[topics/Model/GPT 5]]
-
-![[topics/Model/Claude]]
-
 ![[topics/Concept/Time Horizon Evaluations]]
 
 ![[topics/Platform/METR]]
-
-![[topics/Concept/AI Safety]]
-
-![[topics/Concept/AI Risk Management Framework]]
-
-![[topics/Model/DeepSeek R1]]

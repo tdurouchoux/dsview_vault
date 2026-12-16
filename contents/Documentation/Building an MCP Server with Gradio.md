@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-03-23'
 link: https://www.gradio.app/guides/building-mcp-server-with-gradio
 read_priority: 3
 relevance: 0

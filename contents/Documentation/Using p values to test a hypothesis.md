@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-13'
 link: https://lakens.github.io/statistical_inferences/01-pvalue.html
 read_priority: 5
 relevance: 0

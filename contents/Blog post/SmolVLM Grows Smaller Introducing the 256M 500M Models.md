@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-03'
 link: https://huggingface.co/blog/smolervlm
 read_priority: 4
 relevance: 0

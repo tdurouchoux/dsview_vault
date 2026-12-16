@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-30'
 link: https://kuzudb.com/
 read_priority: 0
 relevance: 3

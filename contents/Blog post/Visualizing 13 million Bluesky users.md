@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-19'
 link: https://joelgustafson.com/posts/2024-11-12/vizualizing-13-million-bluesky-users
 read_priority: 1
 relevance: 0

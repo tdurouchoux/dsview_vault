@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-08-08'
 link: https://github.com/microsoft/graphrag
 read_priority: 1
 relevance: 0

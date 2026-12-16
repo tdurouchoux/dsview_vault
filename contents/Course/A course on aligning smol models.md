@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-08'
 link: https://github.com/huggingface/smol-course
 read_priority: 0
 relevance: 5

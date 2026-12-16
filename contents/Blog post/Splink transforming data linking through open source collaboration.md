@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-09'
 link: https://www.government-transformation.com/data/splink-transforming-data-linking-through-open-source-collaboration
 read_priority: 0
 relevance: 4

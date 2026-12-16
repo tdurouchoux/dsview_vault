@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-09-15'
 link: https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf
 read_priority: 1
 relevance: 0

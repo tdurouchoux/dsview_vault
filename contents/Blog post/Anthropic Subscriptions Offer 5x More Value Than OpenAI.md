@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-06'
 link: https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x
 read_priority: 0
 relevance: 4
@@ -52,20 +53,20 @@ Anthropic's subscription plans currently offer over 5x the API-equivalent value 
 
 ![[topics/Model/Opus]]
 
-![[topics/Model/Fable]]
+![[topics/Platform/OpenAI]]
 
-![[topics/Model/GPT 6 Astra]]
+![[topics/Concept/Tokenomics]]
+
+![[topics/Model/Fable]]
 
 ![[topics/Model/GPT 5]]
 
-![[topics/Concept/Tokenomics]]
+![[topics/Tool/Anthropic]]
+
+![[topics/Model/GPT 6 Astra]]
 
 ![[topics/Concept/Subscription limits]]
 
 ![[topics/Concept/API equivalent value]]
 
 ![[topics/Tool/SemiAnalysis Tokenomics Model]]
-
-![[topics/Tool/Anthropic]]
-
-![[topics/Platform/OpenAI]]

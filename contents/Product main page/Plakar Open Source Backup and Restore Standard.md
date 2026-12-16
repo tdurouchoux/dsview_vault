@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-07-06'
 link: https://www.plakar.io/
 read_priority: 4
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-05-25'
 link: https://www.youtube.com/watch?v=6P3FmJr1B4A
 read_priority: 1
 relevance: 0

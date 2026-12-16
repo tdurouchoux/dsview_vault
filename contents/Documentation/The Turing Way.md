@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-06-15'
 link: https://book.the-turing-way.org/
 read_priority: 4
 relevance: 0

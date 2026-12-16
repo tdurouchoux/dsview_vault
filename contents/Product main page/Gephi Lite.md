@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-25'
 link: https://gephi.org/lite/
 read_priority: 0
 relevance: 5

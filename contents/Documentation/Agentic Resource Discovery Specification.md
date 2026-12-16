@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-22'
 link: https://agenticresourcediscovery.org/
 read_priority: 0
 relevance: 5

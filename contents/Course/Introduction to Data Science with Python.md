@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-09'
 link: https://technicalwriting.dev/data/embeddings.html
 read_priority: 4
 relevance: 0

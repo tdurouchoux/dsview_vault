@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-01'
 link: https://claude.com/blog/introducing-dynamic-workflows-in-claude-code
 read_priority: 0
 relevance: 4

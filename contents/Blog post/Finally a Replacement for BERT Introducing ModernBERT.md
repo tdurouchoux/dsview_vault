@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-01'
 link: https://huggingface.co/blog/modernbert
 read_priority: 4
 relevance: 0

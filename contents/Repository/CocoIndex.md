@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-02'
 link: https://cocoindex.io/
 read_priority: 0
 relevance: 3

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-21'
 link: https://github.com/CocoSgt/riemann-hypothesis-lean
 read_priority: 0
 relevance: 5
@@ -51,10 +52,10 @@ A claimed formal proof of the Riemann Hypothesis and Generalized Riemann Hypothe
 
 ## Topics
 
-![[topics/Model/Riemann Hypothesis]]
-
-![[topics/Model/Generalized Riemann Hypothesis]]
-
 ![[topics/Library/Lean]]
 
 ![[topics/Library/Mathlib]]
+
+![[topics/Model/Riemann Hypothesis]]
+
+![[topics/Model/Generalized Riemann Hypothesis]]

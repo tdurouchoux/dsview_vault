@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-29'
 link: https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/
 read_priority: 0
 relevance: 5

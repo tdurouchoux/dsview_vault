@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-12'
 link: https://readmedium.com/https://medium.com/@ignacio.de.gregorio.noblejas/the-kan-revolution-arriving-at-ai-a13ff540d4e0
 read_priority: 1
 relevance: 0

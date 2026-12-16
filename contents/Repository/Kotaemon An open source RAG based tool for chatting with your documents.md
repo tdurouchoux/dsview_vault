@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-15'
 link: https://github.com/Cinnamon/kotaemon
 read_priority: 4
 relevance: 0

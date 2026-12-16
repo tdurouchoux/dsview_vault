@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-28'
 link: https://github.com/h4ckf0r0day/obscura
 read_priority: 0
 relevance: 2

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-12'
 link: https://www.fharrell.com/post/cluster/
 read_priority: 3
 relevance: 0

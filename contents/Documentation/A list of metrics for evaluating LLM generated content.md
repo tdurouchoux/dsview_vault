@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-29'
 link: https://learn.microsoft.com/en-us/ai/playbook/technology-guidance/generative-ai/working-with-llms/evaluation/list-of-eval-metrics
 read_priority: 1
 relevance: 0

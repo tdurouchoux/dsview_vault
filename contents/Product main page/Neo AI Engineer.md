@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-18'
 link: https://heyneo.so/blog
 read_priority: 3
 relevance: 0

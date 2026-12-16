@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-22'
 link: https://raw.works/rlms-are-the-new-reasoning-models/
 read_priority: 5
 relevance: 0

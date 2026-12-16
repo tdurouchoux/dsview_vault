@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-04-20'
 link: https://github.com/Stability-AI/StableLM
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-19'
 link: https://www.bytebot.ai/
 read_priority: 0
 relevance: 4

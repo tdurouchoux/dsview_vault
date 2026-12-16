@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-29'
 link: https://github.com/anthropics/courses/tree/master/prompt_evaluations
 read_priority: 4
 relevance: 0

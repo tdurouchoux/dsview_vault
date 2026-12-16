@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-28'
 link: https://hai.stanford.edu/ai-index/2026-ai-index-report
 read_priority: 0
 relevance: 4

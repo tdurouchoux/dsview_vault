@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-03-28'
 link: https://arxiv.org/pdf/2602.11865
 read_priority: 4
 relevance: 0

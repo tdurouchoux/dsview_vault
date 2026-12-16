@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-06'
 link: https://www.probabl.ai/skore/
 read_priority: 0
 relevance: 4
@@ -39,10 +40,10 @@ Skore is an AI-powered platform that automates predictive model building with bu
 
 ## Links
 
-- [Skore for Enterprises](https://www.probabl.ai/for-enterprises/) : Detailed information about Skore's enterprise-focused features, deployment options, and use cases for large-scale organizations.
-- [Scikit-learn Central](https://scikit-learn-central.probabl.ai/) : A centralized hub for Scikit-learn resources, including catalogs, tutorials, and best practices for tabular data modeling.
 - [AI Data Scientist Blog](https://www.probabl.ai/blog/) : A blog dedicated to insights, research, and updates on Skore, tabular AI, and data science methodologies.
 - [Book a Demo](https://www.probabl.ai/demo/) : A page to schedule a demonstration of Skore, showcasing its capabilities for enterprises and teams.
+- [Skore for Enterprises](https://www.probabl.ai/for-enterprises/) : Detailed information about Skore's enterprise-focused features, deployment options, and use cases for large-scale organizations.
+- [Scikit-learn Central](https://scikit-learn-central.probabl.ai/) : A centralized hub for Scikit-learn resources, including catalogs, tutorials, and best practices for tabular data modeling.
 - [Skore for Teams](https://www.probabl.ai/skore-team/) : Information about Skore's features tailored for smaller teams, including collaboration and integration with existing workflows.
 
 

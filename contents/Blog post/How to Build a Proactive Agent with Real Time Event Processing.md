@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://pub.towardsai.net/how-to-build-a-proactive-agent-with-real-time-event-processing-203859d0b666
 read_priority: 4
 relevance: 0

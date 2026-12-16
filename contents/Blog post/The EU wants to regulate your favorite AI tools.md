@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-19'
 link: https://www.technologyreview.com/2023/01/10/1066538/the-eu-wants-to-regulate-your-favorite-ai-tools/
 read_priority: 1
 relevance: 0

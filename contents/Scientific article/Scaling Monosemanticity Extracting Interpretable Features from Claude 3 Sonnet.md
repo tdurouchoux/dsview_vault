@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-29'
 link: https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html
 read_priority: 1
 relevance: 0

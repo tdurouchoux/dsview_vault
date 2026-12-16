@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-12'
 link: https://github.com/KindXiaoming/pykan
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-15'
 link: https://github.com/openai/swarm/tree/main
 read_priority: 0
 relevance: 4

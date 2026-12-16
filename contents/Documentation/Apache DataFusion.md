@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-22'
 link: https://datafusion.apache.org/
 read_priority: 0
 relevance: 4

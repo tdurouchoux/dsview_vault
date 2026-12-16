@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-12-13'
 link: https://gpt-vis.antv.vision/
 read_priority: 0
 relevance: 4
@@ -51,6 +52,8 @@ GPT-Vis is an open-source tool that transforms AI-generated data into interactiv
 
 ## Topics
 
+![[topics/Concept/Agent Skills]]
+
 ![[topics/Library/GPT Vis]]
 
 ![[topics/Library/AntV G2]]
@@ -60,8 +63,6 @@ GPT-Vis is an open-source tool that transforms AI-generated data into interactiv
 ![[topics/Library/AntV T8]]
 
 ![[topics/Concept/Theme Configuration]]
-
-![[topics/Concept/Agent Skills]]
 
 ![[topics/Dataset/revenue csv]]
 

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-19'
 link: https://mistral.ai/news/mistral-small-3-1
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-05'
 link: https://research.google/blog/instructpipe-generating-visual-blocks-pipelines-with-human-instructions-and-llms/
 read_priority: 2
 relevance: 0

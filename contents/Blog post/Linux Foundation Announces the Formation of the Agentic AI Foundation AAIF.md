@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-07'
 link: https://aaif.io/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation-aaif-anchored-by-new-project-contributions-including-model-context-protocol-mcp-goose-and-agents-md/
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-14'
 link: https://github.com/beowolx/rensa
 read_priority: 0
 relevance: 4

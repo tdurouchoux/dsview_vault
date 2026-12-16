@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-15'
 link: https://www.scientificdiscovery.dev/p/salonis-guide-to-data-visualization
 read_priority: 2
 relevance: 0

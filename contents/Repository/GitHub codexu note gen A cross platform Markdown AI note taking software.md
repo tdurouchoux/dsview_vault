@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-18'
 link: https://github.com/codexu/note-gen
 read_priority: 0
 relevance: 3

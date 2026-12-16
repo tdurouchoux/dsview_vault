@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-03-09'
 link: https://www.databenchmarks.com/
 read_priority: 0
 relevance: 3

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-26'
 link: https://lukasatkinson.de/2024/python-cpu-caching/
 read_priority: 5
 relevance: 0

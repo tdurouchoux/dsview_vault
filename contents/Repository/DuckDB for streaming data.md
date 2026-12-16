@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-07'
 link: https://github.com/turbolytics/sql-flow
 read_priority: 3
 relevance: 0

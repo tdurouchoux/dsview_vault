@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-21'
 link: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
 read_priority: 5
 relevance: 0

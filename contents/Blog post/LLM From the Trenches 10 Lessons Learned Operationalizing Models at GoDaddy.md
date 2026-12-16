@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-07'
 link: https://www.godaddy.com/resources/news/llm-from-the-trenches-10-lessons-learned-operationalizing-models-at-godaddy
 read_priority: 0
 relevance: 0

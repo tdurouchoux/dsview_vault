@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-11'
 link: https://e-means.github.io/
 read_priority: 0
 relevance: 4
@@ -47,6 +48,10 @@ e-means is a modern k-means replacement that achieves ~10× speedup in epochs an
 
 ## Topics
 
+![[topics/Concept/Scaling Laws]]
+
+![[topics/Tool/FAISS]]
+
 ![[topics/Model/e means]]
 
 ![[topics/Model/Lloyd s algorithm]]
@@ -58,7 +63,3 @@ e-means is a modern k-means replacement that achieves ~10× speedup in epochs an
 ![[topics/Concept/Exponential Moving Average EMA updates]]
 
 ![[topics/Concept/Dead cluster revival]]
-
-![[topics/Tool/FAISS]]
-
-![[topics/Concept/Scaling Laws]]

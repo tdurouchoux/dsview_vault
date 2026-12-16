@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-22'
 link: https://minishlab.github.io/semhash-blogpost/
 read_priority: 0
 relevance: 4

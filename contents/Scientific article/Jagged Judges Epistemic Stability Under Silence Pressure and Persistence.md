@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-08-26'
 link: https://www.jagged-judges.com/paper
 read_priority: 4
 relevance: 0
@@ -53,15 +54,15 @@ The Wiggle Framework reveals that LLM judges often flip their verdicts under pre
 
 ## Topics
 
-![[topics/Concept/Wiggle Framework]]
-
-![[topics/Concept/AI Robustness and Resilience]]
-
 ![[topics/Concept/LLM as Judge]]
 
 ![[topics/Model/GPT]]
 
 ![[topics/Model/Claude Opus]]
+
+![[topics/Concept/AI Robustness and Resilience]]
+
+![[topics/Concept/Wiggle Framework]]
 
 ![[topics/Model/Grok 4 1 Reasoning]]
 

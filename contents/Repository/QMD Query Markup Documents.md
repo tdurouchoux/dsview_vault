@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-21'
 link: https://github.com/tobi/qmd
 read_priority: 0
 relevance: 4
@@ -76,9 +77,15 @@ QMD is a local, hybrid search engine for markdown, docs, and transcripts that co
 
 ## Topics
 
-![[topics/Library/node llama cpp]]
+![[topics/Concept/Model Context Protocol MCP]]
+
+![[topics/Concept/GGUF]]
+
+![[topics/Tool/sqlite vec]]
 
 ![[topics/Model/EmbeddingGemma]]
+
+![[topics/Library/node llama cpp]]
 
 ![[topics/Model/qwen3 reranker 0 6b]]
 
@@ -88,10 +95,4 @@ QMD is a local, hybrid search engine for markdown, docs, and transcripts that co
 
 ![[topics/Concept/AST aware chunking]]
 
-![[topics/Concept/Model Context Protocol MCP]]
-
 ![[topics/Tool/tree sitter]]
-
-![[topics/Tool/sqlite vec]]
-
-![[topics/Concept/GGUF]]

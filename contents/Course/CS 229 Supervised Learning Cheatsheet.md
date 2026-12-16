@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-16'
 link: https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-supervised-learning
 read_priority: 0
 relevance: 5

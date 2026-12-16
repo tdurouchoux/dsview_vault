@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-27'
 link: https://www.open-notebook.ai/
 read_priority: 0
 relevance: 4

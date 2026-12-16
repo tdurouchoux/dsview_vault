@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-21'
 link: https://huggingface.co/learn/mcp-course/unit0/introduction
 read_priority: 5
 relevance: 0

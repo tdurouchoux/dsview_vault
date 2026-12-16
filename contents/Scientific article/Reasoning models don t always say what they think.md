@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-09'
 link: https://www.anthropic.com/research/reasoning-models-dont-say-think
 read_priority: 4
 relevance: 0

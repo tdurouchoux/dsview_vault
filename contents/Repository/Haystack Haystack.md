@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-28'
 link: https://haystack.deepset.ai/
 read_priority: 0
 relevance: 0

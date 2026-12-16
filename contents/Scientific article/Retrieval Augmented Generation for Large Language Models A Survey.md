@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-01-11'
 link: https://arxiv.org/pdf/2312.10997v1.pdf
 read_priority: 1
 relevance: 0

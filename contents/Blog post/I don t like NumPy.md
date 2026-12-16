@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-28'
 link: https://dynomight.net/numpy/
 read_priority: 4
 relevance: 0

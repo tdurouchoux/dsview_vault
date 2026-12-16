@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-19'
 link: https://jax-ml.github.io/scaling-book/gpus/
 read_priority: 5
 relevance: 0

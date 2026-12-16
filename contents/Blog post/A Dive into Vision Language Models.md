@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-03'
 link: https://huggingface.co/blog/vision_language_pretraining
 read_priority: 3
 relevance: 0

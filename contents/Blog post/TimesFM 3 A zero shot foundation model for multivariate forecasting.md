@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-14'
 link: https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/
 read_priority: 4
 relevance: 0
@@ -48,9 +49,15 @@ TimesFM-3 is a zero-shot foundation model for multivariate time series forecasti
 
 ## Topics
 
-![[topics/Model/TimesFM 3]]
-
 ![[topics/Model/Time Series Foundation Models TSFMs]]
+
+![[topics/Tool/GitHub]]
+
+![[topics/Platform/Hugging Face]]
+
+![[topics/Tool/Google BigQuery]]
+
+![[topics/Model/TimesFM 3]]
 
 ![[topics/Dataset/Gift Eval]]
 
@@ -58,12 +65,6 @@ TimesFM-3 is a zero-shot foundation model for multivariate time series forecasti
 
 ![[topics/Dataset/Time]]
 
-![[topics/Tool/Google BigQuery]]
-
 ![[topics/Concept/Multivariate forecasting]]
 
 ![[topics/Concept/Zero shot forecasting]]
-
-![[topics/Tool/GitHub]]
-
-![[topics/Platform/Hugging Face]]

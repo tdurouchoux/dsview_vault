@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-10-01'
 link: https://www.anthropic.com/news/claude-sonnet-4-5
 read_priority: 2
 relevance: 0

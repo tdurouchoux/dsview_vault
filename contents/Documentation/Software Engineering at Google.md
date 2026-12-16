@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-19'
 link: https://abseil.io/resources/swe-book
 read_priority: 1
 relevance: 0

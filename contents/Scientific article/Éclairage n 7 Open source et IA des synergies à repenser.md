@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-23'
 link: https://www.peren.gouv.fr/actualites/2024-04-03_eclairage_sur_os-iag
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-12-14'
 link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
 read_priority: 0
 relevance: 4
@@ -48,6 +49,12 @@ Nano Banana 3 is Google’s latest image model enabling precise, layer-based edi
 
 ## Topics
 
+![[topics/Concept/SynthID]]
+
+![[topics/Platform/Google AI Studio]]
+
+![[topics/Platform/Figma]]
+
 ![[topics/Model/Nano Banana 3]]
 
 ![[topics/Platform/Gemini app]]
@@ -57,9 +64,3 @@ Nano Banana 3 is Google’s latest image model enabling precise, layer-based edi
 ![[topics/Concept/C2PA Content Credentials]]
 
 ![[topics/Platform/Adobe]]
-
-![[topics/Platform/Google AI Studio]]
-
-![[topics/Concept/SynthID]]
-
-![[topics/Platform/Figma]]

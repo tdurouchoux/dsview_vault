@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-26'
 link: https://dzidas.com/ml/2024/10/22/implementing-data-science-projects/
 read_priority: 2
 relevance: 0

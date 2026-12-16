@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-14'
 link: https://samwho.dev/reservoir-sampling/
 read_priority: 4
 relevance: 0

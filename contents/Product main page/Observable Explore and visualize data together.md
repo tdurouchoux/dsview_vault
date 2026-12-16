@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-28'
 link: https://observablehq.com/
 read_priority: 0
 relevance: 0

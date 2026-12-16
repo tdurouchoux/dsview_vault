@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-13'
 link: https://darioamodei.com/post/we-must-pace-the-frontier
 read_priority: 0
 relevance: 4
@@ -54,18 +55,18 @@ Dario Amodei argues for deliberately pacing AI development to ensure safety keep
 
 ![[topics/Concept/Recursive Self Improvement RSI]]
 
-![[topics/Concept/Embedded Evaluators]]
+![[topics/Concept/AI Safety]]
+
+![[topics/Concept/AI Alignment]]
+
+![[topics/Concept/Interpretable Machine Learning]]
 
 ![[topics/Platform/METR]]
 
-![[topics/Concept/Interpretable Machine Learning]]
+![[topics/Concept/Embedded Evaluators]]
 
 ![[topics/Concept/AI Pacing]]
 
 ![[topics/Concept/Operational Excellence AI]]
 
-![[topics/Concept/AI Safety]]
-
 ![[topics/Concept/AI Geopolitical Coordination]]
-
-![[topics/Concept/AI Alignment]]

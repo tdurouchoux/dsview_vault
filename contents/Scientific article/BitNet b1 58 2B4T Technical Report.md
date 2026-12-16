@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-21'
 link: https://arxiv.org/abs/2504.12285
 read_priority: 3
 relevance: 0

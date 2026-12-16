@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-01-28'
 link: https://readmedium.com/https://towardsdatascience.com/how-to-evaluate-llm-summarization-18a040c3905d
 read_priority: 3
 relevance: 0

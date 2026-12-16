@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-14'
 link: https://goyalpramod.github.io/blogs/Transformers_laid_out/
 read_priority: 3
 relevance: 0

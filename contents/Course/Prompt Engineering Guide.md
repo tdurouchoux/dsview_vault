@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-29'
 link: https://www.promptingguide.ai/fr/introduction
 read_priority: 0
 relevance: 3

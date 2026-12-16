@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-14'
 link: https://readmedium.com/https://netflixtechblog.com/part-1-a-survey-of-analytics-engineering-work-at-netflix-d761cfd551ee
 read_priority: 4
 relevance: 0

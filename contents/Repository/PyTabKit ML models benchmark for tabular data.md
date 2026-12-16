@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-15'
 link: https://github.com/dholzmueller/pytabkit
 read_priority: 0
 relevance: 5

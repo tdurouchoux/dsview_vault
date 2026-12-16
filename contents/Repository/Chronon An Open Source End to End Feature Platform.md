@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-02'
 link: https://chronon.ai/
 read_priority: 1
 relevance: 0

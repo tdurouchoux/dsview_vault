@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-04'
 link: https://www.drawdb.app/
 read_priority: 3
 relevance: 0

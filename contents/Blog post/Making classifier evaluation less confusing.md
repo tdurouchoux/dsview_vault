@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-06'
 link: https://mindfulmodeler.substack.com/p/making-classifier-evaluation-less
 read_priority: 0
 relevance: 2

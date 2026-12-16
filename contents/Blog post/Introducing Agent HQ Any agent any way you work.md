@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-20'
 link: https://github.blog/news-insights/company-news/welcome-home-agents/
 read_priority: 2
 relevance: 0

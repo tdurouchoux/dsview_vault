@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-01'
 link: https://claude.com/product/claude-security
 read_priority: 0
 relevance: 4

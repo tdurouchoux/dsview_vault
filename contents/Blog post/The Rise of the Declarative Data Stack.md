@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-18'
 link: https://www.rilldata.com/blog/the-rise-of-the-declarative-data-stack
 read_priority: 3
 relevance: 0

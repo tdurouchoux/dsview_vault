@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-27'
 link: https://github.com/flwrlabs/flower
 read_priority: 0
 relevance: 5
@@ -44,6 +45,8 @@ Flower (`flwr`) is a customizable, framework-agnostic federated learning (FL) fr
 
 ## Topics
 
+![[topics/Concept/Federated Learning]]
+
 ![[topics/Platform/Flower]]
 
 ![[topics/Model/FedAvg]]
@@ -61,5 +64,3 @@ Flower (`flwr`) is a customizable, framework-agnostic federated learning (FL) fr
 ![[topics/Model/FedNova]]
 
 ![[topics/Tool/Opacus]]
-
-![[topics/Concept/Federated Learning]]

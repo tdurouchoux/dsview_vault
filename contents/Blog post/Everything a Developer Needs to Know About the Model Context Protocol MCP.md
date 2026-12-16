@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-19'
 link: https://neo4j.com/blog/developer/model-context-protocol/
 read_priority: 0
 relevance: 3

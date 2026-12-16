@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-03'
 link: https://blog.tensorflow.org/2024/02/graph-neural-networks-in-tensorflow.html
 read_priority: 3
 relevance: 0

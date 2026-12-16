@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-29'
 link: https://github.com/weaviate/Verba
 read_priority: 1
 relevance: 0

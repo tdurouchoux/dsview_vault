@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-24'
 link: https://www.answer.ai/posts/2024-09-16-rerankers.html
 read_priority: 4
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-08-27'
 link: https://arxiv.org/pdf/2606.30410
 read_priority: 5
 relevance: 0
@@ -56,20 +57,20 @@ This paper evaluates the generalization of tabular foundation models (TFMs) beyo
 
 ## Topics
 
-![[topics/Platform/Google Cloud]]
-
-![[topics/Model/TabFM]]
-
-![[topics/Library/TabPFN Tabular Prior data Fitted Networks]]
-
 ![[topics/Library/skrub]]
 
-![[topics/Model/CatBoost]]
+![[topics/Model/XGBoost]]
 
 ![[topics/Model/LightGBM]]
 
-![[topics/Model/XGBoost]]
+![[topics/Model/CatBoost]]
+
+![[topics/Platform/Google Cloud]]
+
+![[topics/Library/TabPFN Tabular Prior data Fitted Networks]]
 
 ![[topics/Model/RealMLP]]
 
 ![[topics/Model/TabM]]
+
+![[topics/Model/TabFM]]

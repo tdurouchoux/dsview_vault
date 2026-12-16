@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-24'
 link: https://primeradiant.com/blog/2026/smevals.html
 read_priority: 0
 relevance: 2
@@ -46,11 +47,13 @@ smevals is a lightweight Python CLI tool for evaluating models, prompts, and har
 
 ## Topics
 
+![[topics/Model/GPT]]
+
+![[topics/Tool/Claude Code]]
+
 ![[topics/Library/smevals]]
 
 ![[topics/Tool/llm CLI]]
-
-![[topics/Model/GPT]]
 
 ![[topics/Model/GPT 5]]
 
@@ -63,5 +66,3 @@ smevals is a lightweight Python CLI tool for evaluating models, prompts, and har
 ![[topics/Concept/Grader]]
 
 ![[topics/Concept/Checker]]
-
-![[topics/Tool/Claude Code]]

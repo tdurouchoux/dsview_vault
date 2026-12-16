@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-27'
 link: https://ohshitgit.com/
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-04'
 link: https://db.cs.cmu.edu/seminar2025/
 read_priority: 4
 relevance: 0

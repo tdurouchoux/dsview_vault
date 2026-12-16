@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-11-24'
 link: https://github.com/inseefrlab/torchTextClassifiers
 read_priority: 5
 relevance: 0
@@ -49,6 +50,8 @@ torchTextClassifiers is a PyTorch-based framework for text classification with c
 
 ## Topics
 
+![[topics/Library/PyTorch Lightning]]
+
 ![[topics/Library/torchTextClassifiers]]
 
 ![[topics/Library/Captum]]
@@ -58,5 +61,3 @@ torchTextClassifiers is a PyTorch-based framework for text classification with c
 ![[topics/Concept/Label attention]]
 
 ![[topics/Concept/Multiclass and multilabel classification]]
-
-![[topics/Library/PyTorch Lightning]]

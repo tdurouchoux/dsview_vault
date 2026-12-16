@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-12'
 link: https://declaude.org/watermarking/
 read_priority: 0
 relevance: 4
@@ -52,6 +53,10 @@ AI text watermarking embeds invisible, copy-resistant markers in AI-generated te
 
 ![[topics/Model/Claude]]
 
+![[topics/Concept/SynthID]]
+
+![[topics/Model/Gemini]]
+
 ![[topics/Library/MarkLLM]]
 
 ![[topics/Concept/AI text watermarking]]
@@ -60,10 +65,6 @@ AI text watermarking embeds invisible, copy-resistant markers in AI-generated te
 
 ![[topics/Concept/EXP scheme]]
 
-![[topics/Concept/SynthID]]
-
 ![[topics/Dataset/ICML 2023]]
 
 ![[topics/Dataset/Nature 2024]]
-
-![[topics/Model/Gemini]]

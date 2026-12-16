@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-19'
 link: https://huyenchip.com/2023/01/08/self-serve-feature-platforms.html
 read_priority: 1
 relevance: 0

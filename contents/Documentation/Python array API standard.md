@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-08-17'
 link: https://data-apis.org/array-api/latest/purpose_and_scope.html
 read_priority: 4
 relevance: 0
@@ -56,22 +57,22 @@ The Python Array API Standard 2025.12 aims to unify the fragmented landscape of 
 
 ## Topics
 
-![[topics/Platform/Python array API standard]]
-
-![[topics/Library/TensorFlow]]
-
-![[topics/Library/MXNet]]
-
-![[topics/Library/xarray]]
-
-![[topics/Concept/Array API compliance]]
-
-![[topics/Library/NumPy]]
-
-![[topics/Library/PyTorch]]
+![[topics/Library/Dask]]
 
 ![[topics/Library/JAX]]
 
-![[topics/Library/Dask]]
+![[topics/Library/NumPy]]
 
 ![[topics/Library/CuPy]]
+
+![[topics/Library/PyTorch]]
+
+![[topics/Library/xarray]]
+
+![[topics/Library/MXNet]]
+
+![[topics/Library/TensorFlow]]
+
+![[topics/Platform/Python array API standard]]
+
+![[topics/Concept/Array API compliance]]

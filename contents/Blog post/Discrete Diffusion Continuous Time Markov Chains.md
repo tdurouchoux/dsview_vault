@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-28'
 link: https://www.inference.vc/discrete-diffusion-continuous-time-markov-chains/
 read_priority: 4
 relevance: 0

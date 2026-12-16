@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-11'
 link: https://aeturrell.com/blog/posts/the-data-validation-landscape-in-2025/
 read_priority: 3
 relevance: 0

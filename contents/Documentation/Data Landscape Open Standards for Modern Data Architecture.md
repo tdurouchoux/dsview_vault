@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-27'
 link: https://www.data-landscape.com/
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-19'
 link: https://eugeneyan.com//writing/recsys-llm/
 read_priority: 4
 relevance: 0

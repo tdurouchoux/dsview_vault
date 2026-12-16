@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-22'
 link: https://www.comet.com/site/products/opik/
 read_priority: 0
 relevance: 4

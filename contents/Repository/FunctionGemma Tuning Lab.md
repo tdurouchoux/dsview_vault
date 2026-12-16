@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-01'
 link: https://huggingface.co/spaces/google/functiongemma-tuning-lab
 read_priority: 0
 relevance: 5

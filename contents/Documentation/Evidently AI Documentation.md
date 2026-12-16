@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-01-25'
 link: https://docs.evidentlyai.com/
 read_priority: 4
 relevance: 0

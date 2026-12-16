@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-15'
 link: https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/
 read_priority: 0
 relevance: 5

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-09'
 link: https://sqlmesh.com/
 read_priority: 2
 relevance: 0

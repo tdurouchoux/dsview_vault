@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-17'
 link: https://www.daft.ai/
 read_priority: 0
 relevance: 5
@@ -51,20 +52,20 @@ Daft is an open-source, multimodal data engine designed to streamline AI pipelin
 
 ## Topics
 
-![[topics/Library/Daft]]
+![[topics/Concept/Ray]]
+
+![[topics/Library/Pandas]]
+
+![[topics/Platform/Azure]]
 
 ![[topics/Platform/AWS]]
 
 ![[topics/Concept/Parquet]]
 
-![[topics/Platform/Azure]]
+![[topics/Library/PyTorch]]
 
 ![[topics/Platform/Google Cloud]]
 
-![[topics/Concept/Ray]]
-
-![[topics/Library/Pandas]]
-
-![[topics/Library/PyTorch]]
-
 ![[topics/Platform/Unity Catalog]]
+
+![[topics/Library/Daft]]

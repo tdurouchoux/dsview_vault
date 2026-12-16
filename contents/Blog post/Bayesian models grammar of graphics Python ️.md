@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-07'
 link: https://drbenvincent.github.io/posts/mcmc_grammar_of_graphics.html
 read_priority: 5
 relevance: 0

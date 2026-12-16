@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-03-23'
 link: https://github.com/pydantic/monty
 read_priority: 0
 relevance: 4

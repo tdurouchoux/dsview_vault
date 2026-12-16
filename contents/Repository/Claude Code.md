@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-28'
 link: https://github.com/anthropics/claude-code
 read_priority: 0
 relevance: 5

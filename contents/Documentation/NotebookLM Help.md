@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-20'
 link: https://support.google.com/notebooklm/answer/16070070
 read_priority: 5
 relevance: 0

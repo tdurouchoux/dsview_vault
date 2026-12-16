@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-01'
 link: https://cursor.com/blog/building-bugbot
 read_priority: 0
 relevance: 4

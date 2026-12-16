@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-26'
 link: https://jupytergis.readthedocs.io/en/latest/
 read_priority: 0
 relevance: 3

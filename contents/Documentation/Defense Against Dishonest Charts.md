@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-18'
 link: https://flowingdata.com/projects/dishonest-charts/
 read_priority: 4
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-09-15'
 link: https://readmedium.com/https://medium.com/@liamwr17/stop-pickling-your-ml-models-use-onnx-instead-983cd4561e3a
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-10-05'
 link: https://readmedium.com/https://towardsdatascience.com/the-olympics-of-ai-benchmarking-machine-learning-systems-c4b2051fbd2b
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-04'
 link: https://notstatschat.rbind.io/2025/12/01/horses-or-zebras/
 read_priority: 0
 relevance: 3

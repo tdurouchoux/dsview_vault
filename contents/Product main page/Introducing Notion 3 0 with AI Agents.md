@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-09-21'
 link: https://www.notion.com/blog/introducing-notion-3-0
 read_priority: 5
 relevance: 0

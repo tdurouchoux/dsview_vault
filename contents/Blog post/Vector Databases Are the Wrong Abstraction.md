@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-01'
 link: https://www.timescale.com/blog/vector-databases-are-the-wrong-abstraction/
 read_priority: 4
 relevance: 0

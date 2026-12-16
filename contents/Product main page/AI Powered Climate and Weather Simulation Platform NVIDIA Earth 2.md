@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-03'
 link: https://www.nvidia.com/en-us/high-performance-computing/earth-2/
 read_priority: 0
 relevance: 4

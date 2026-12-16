@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-17'
 link: https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/
 read_priority: 0
 relevance: 5

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-24'
 link: https://eliottkalfon.github.io/ml_intuition/
 read_priority: 4
 relevance: 0

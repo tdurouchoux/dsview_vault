@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-07'
 link: https://www.quantamagazine.org/when-chatgpt-broke-an-entire-field-an-oral-history-20250430/
 read_priority: 3
 relevance: 0

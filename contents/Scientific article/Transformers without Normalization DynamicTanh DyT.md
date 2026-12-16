@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-17'
 link: https://jiachenzhu.github.io/DyT/
 read_priority: 3
 relevance: 0

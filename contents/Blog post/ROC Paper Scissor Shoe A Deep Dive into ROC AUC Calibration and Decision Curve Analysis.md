@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-10-17'
 link: https://www.kenkoonwong.com/blog/roc-auc-dca/
 read_priority: 4
 relevance: 0
@@ -52,7 +53,13 @@ A deep dive into ROC-AUC, its limitations (low prevalence, miscalibration), and 
 
 ## Topics
 
+![[topics/Model/XGBoost]]
+
+![[topics/Concept/Calibration]]
+
 ![[topics/Concept/ROC Curve and AUC]]
+
+![[topics/Concept/Brier Score]]
 
 ![[topics/Concept/Cox calibration]]
 
@@ -64,10 +71,4 @@ A deep dive into ROC-AUC, its limitations (low prevalence, miscalibration), and 
 
 ![[topics/Library/pROC]]
 
-![[topics/Concept/Calibration]]
-
 ![[topics/Concept/Low prevalence]]
-
-![[topics/Concept/Brier Score]]
-
-![[topics/Model/XGBoost]]

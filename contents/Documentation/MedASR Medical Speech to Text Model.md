@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-29'
 link: https://developers.google.com/health-ai-developer-foundations/medasr
 read_priority: 0
 relevance: 4

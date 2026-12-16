@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-03'
 link: https://research.google/blog/ds-star-a-state-of-the-art-versatile-data-science-agent/
 read_priority: 0
 relevance: 3

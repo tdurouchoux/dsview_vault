@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-28'
 link: https://www.darioamodei.com/post/the-urgency-of-interpretability
 read_priority: 5
 relevance: 0

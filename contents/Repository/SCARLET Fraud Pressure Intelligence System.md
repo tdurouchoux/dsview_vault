@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-10-22'
 link: https://github.com/p-hereford/scarlet
 read_priority: 0
 relevance: 3
@@ -54,6 +55,8 @@ SCARLET is a fraud-pressure intelligence system for JPMorgan that converts fragm
 
 ## Topics
 
+![[topics/Library/Scikit Learn]]
+
 ![[topics/Platform/SCARLET]]
 
 ![[topics/Tool/CFPB Consumer Complaint Database]]
@@ -67,5 +70,3 @@ SCARLET is a fraud-pressure intelligence system for JPMorgan that converts fragm
 ![[topics/Concept/Regime classification]]
 
 ![[topics/Concept/Control posture]]
-
-![[topics/Library/Scikit Learn]]

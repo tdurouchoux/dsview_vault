@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-12-09'
 link: https://blog.google/products/gemini/gemini-3/
 read_priority: 2
 relevance: 0

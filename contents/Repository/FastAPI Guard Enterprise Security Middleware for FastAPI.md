@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-31'
 link: https://fastapi-guard.com/
 read_priority: 0
 relevance: 3

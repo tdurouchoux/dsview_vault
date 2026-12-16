@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-24'
 link: https://snap-stanford.github.io/cs224w-notes/
 read_priority: 1
 relevance: 0

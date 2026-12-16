@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-19'
 link: https://dbml.dbdiagram.io/home/
 read_priority: 0
 relevance: 4

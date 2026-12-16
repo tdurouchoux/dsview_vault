@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-04-13'
 link: https://tanthiamhuat.files.wordpress.com/2018/03/deeplearningwithpython.pdf
 read_priority: 1
 relevance: 0

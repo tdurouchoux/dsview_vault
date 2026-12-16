@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-12'
 link: https://thinkinginpython.com/01_Introduction.html
 read_priority: 4
 relevance: 0

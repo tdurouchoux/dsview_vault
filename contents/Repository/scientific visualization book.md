@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-09-29'
 link: https://github.com/rougier/scientific-visualization-book
 read_priority: 1
 relevance: 0

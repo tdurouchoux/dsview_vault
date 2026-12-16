@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-21'
 link: https://www.pymc-labs.com/blog-posts/probabilistic-forecasting/
 read_priority: 4
 relevance: 0

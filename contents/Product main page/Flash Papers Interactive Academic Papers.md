@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-26'
 link: https://flashpapers.ai/
 read_priority: 0
 relevance: 4
@@ -39,9 +40,13 @@ Flash Papers transforms static academic papers into interactive, explorable web 
 
 ## Topics
 
-![[topics/Platform/Flash Papers]]
-
 ![[topics/Concept/LoRA Low Rank Adaptation]]
+
+![[topics/Platform/OpenRouter]]
+
+![[topics/Platform/Google AI Studio]]
+
+![[topics/Platform/Flash Papers]]
 
 ![[topics/Model/Denoising Diffusion Probabilistic Models DDPM]]
 
@@ -52,7 +57,3 @@ Flash Papers transforms static academic papers into interactive, explorable web 
 ![[topics/Dataset/RLVR MATH 500]]
 
 ![[topics/Tool/Anthropic]]
-
-![[topics/Platform/Google AI Studio]]
-
-![[topics/Platform/OpenRouter]]

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-05-29'
 link: https://cprimozic.net/blog/building-embedding-visualizations-from-user-profiles/
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-04'
 link: https://motherduck.com/learn-more/duckdb-vs-sqlite-databases/
 read_priority: 0
 relevance: 3

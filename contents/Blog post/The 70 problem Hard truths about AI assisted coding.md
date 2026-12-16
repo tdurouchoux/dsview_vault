@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-20'
 link: https://addyo.substack.com/p/the-70-problem-hard-truths-about
 read_priority: 5
 relevance: 0

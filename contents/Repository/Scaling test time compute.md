@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://huggingface.co/spaces/HuggingFaceH4/blogpost-scaling-test-time-compute
 read_priority: 3
 relevance: 0

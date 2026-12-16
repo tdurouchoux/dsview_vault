@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-09'
 link: https://www.gauge.sh/blog/how-to-build-hot-module-replacement-in-python
 read_priority: 4
 relevance: 0

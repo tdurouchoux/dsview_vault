@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-26'
 link: https://hamel.dev/blog/posts/revenge/
 read_priority: 0
 relevance: 2

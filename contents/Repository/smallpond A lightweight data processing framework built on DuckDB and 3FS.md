@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-09'
 link: https://github.com/deepseek-ai/smallpond
 read_priority: 2
 relevance: 0

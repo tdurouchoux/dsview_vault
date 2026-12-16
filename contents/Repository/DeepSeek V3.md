@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://github.com/deepseek-ai/DeepSeek-V3
 read_priority: 1
 relevance: 0

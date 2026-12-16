@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-27'
 link: https://www.datagibberish.com/p/stop-starting-data-projects
 read_priority: 0
 relevance: 2

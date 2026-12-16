@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-10-13'
 link: https://www.deepmind.com/blog/discovering-novel-algorithms-with-alphatensor
 read_priority: 1
 relevance: 0

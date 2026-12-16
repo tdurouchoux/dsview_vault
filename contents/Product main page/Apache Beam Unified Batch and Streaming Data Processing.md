@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-27'
 link: https://beam.apache.org/
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-18'
 link: https://homebrew.ltd/blog/llama-learns-to-talk
 read_priority: 1
 relevance: 0

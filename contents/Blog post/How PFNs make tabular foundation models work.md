@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-03-14'
 link: https://mindfulmodeler.substack.com/p/how-pfns-make-tabular-foundation
 read_priority: 0
 relevance: 4

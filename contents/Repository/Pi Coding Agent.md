@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-05-18'
 link: https://pi.dev/
 read_priority: 0
 relevance: 4

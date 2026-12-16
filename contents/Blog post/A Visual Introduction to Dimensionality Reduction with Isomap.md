@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-08'
 link: https://alechelbling.com/blog/isomap/
 read_priority: 0
 relevance: 3

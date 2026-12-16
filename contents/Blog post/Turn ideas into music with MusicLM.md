@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-05-25'
 link: https://blog.google/technology/ai/musiclm-google-ai-test-kitchen/
 read_priority: 1
 relevance: 0

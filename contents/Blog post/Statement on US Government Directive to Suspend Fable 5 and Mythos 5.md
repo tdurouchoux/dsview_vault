@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-14'
 link: https://www.anthropic.com/news/fable-mythos-access
 read_priority: 0
 relevance: 5

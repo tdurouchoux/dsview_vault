@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-14'
 link: https://huyenchip.com//2025/01/07/agents.html
 read_priority: 4
 relevance: 0

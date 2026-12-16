@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-01-25'
 link: https://github.com/cxli233/FriendsDontLetFriends
 read_priority: 1
 relevance: 0

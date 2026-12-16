@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-08'
 link: https://zed.dev/
 read_priority: 1
 relevance: 0

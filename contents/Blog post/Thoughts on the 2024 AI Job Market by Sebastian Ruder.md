@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-22'
 link: https://newsletter.ruder.io/p/thoughts-on-the-2024-ai-job-market
 read_priority: 1
 relevance: 0

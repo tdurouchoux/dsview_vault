@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-22'
 link: https://arxiv.org/pdf/2505.10468
 read_priority: 4
 relevance: 0

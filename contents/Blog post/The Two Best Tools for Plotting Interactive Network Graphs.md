@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-11-30'
 link: https://readmedium.com/https://medium.com/@bl3e967/the-two-best-tools-for-plotting-interactive-network-graphs-8d352aa894d4
 read_priority: 1
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-24'
 link: https://simonwillison.net/2025/Dec/31/the-year-in-llms/
 read_priority: 0
 relevance: 4

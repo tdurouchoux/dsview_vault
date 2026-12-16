@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-27'
 link: https://github.com/pyc-team/pytorch_concepts
 read_priority: 0
 relevance: 4
@@ -40,6 +41,10 @@ PyC is an alpha-stage PyTorch/PyTorch Lightning library for building interpretab
 
 ## Topics
 
+![[topics/Concept/Concept based Modeling]]
+
+![[topics/Library/PyTorch]]
+
 ![[topics/Library/PyC]]
 
 ![[topics/Library/PyTorch Lightning]]
@@ -51,7 +56,3 @@ PyC is an alpha-stage PyTorch/PyTorch Lightning library for building interpretab
 ![[topics/Concept/Interpretable Machine Learning]]
 
 ![[topics/Concept/Probabilistic Graphical Models]]
-
-![[topics/Concept/Concept based Modeling]]
-
-![[topics/Library/PyTorch]]

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-24'
 link: https://distill.pub/2021/gnn-intro/
 read_priority: 1
 relevance: 0

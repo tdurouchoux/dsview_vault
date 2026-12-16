@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-04'
 link: https://github.com/iyaja/llama-fs
 read_priority: 0
 relevance: 5

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-07'
 link: https://livebench.ai/
 read_priority: 0
 relevance: 2

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-26'
 link: https://alex-jacobs.com/posts/the-case-against-pgvector/
 read_priority: 0
 relevance: 4

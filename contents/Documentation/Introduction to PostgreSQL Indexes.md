@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-02-19'
 link: https://dlt.github.io/blog/posts/introduction-to-postgresql-indexes/
 read_priority: 4
 relevance: 0

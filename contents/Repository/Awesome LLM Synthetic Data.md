@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-12'
 link: https://github.com/wasiahmad/Awesome-LLM-Synthetic-Data
 read_priority: 3
 relevance: 0

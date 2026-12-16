@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-06'
 link: https://davidsj.substack.com/p/foundation
 read_priority: 3
 relevance: 0

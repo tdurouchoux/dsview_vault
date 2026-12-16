@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-10-17'
 link: https://developers.openai.com/api/docs/guides/decisions
 read_priority: 0
 relevance: 5
@@ -50,10 +51,10 @@ The Decisions API is a new OpenAI endpoint that evaluates text or images and ret
 
 ## Topics
 
-![[topics/Model/gpt 6 luna]]
-
-![[topics/Tool/Decisions API]]
-
 ![[topics/Concept/Structured Outputs]]
 
 ![[topics/Platform/OpenAI API]]
+
+![[topics/Model/gpt 6 luna]]
+
+![[topics/Tool/Decisions API]]

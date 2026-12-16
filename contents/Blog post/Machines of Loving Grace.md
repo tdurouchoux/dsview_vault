@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-16'
 link: https://darioamodei.com/machines-of-loving-grace
 read_priority: 3
 relevance: 0

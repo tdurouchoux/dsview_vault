@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-25'
 link: https://huggingface.co/learn/agents-course/unit0/introduction
 read_priority: 4
 relevance: 0

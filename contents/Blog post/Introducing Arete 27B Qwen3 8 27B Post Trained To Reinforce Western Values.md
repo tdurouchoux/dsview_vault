@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-12-13'
 link: https://nousresearch.com/arete
 read_priority: 0
 relevance: 3
@@ -59,9 +60,15 @@ Nous Research post-trained Alibaba’s Qwen3.8-27B to create Arete-27B, a model 
 
 ## Topics
 
-![[topics/Model/Arete 27B]]
+![[topics/Concept/Open Weight Models]]
 
 ![[topics/Model/Qwen3]]
+
+![[topics/Concept/AI Alignment]]
+
+![[topics/Model/Inkling]]
+
+![[topics/Model/Arete 27B]]
 
 ![[topics/Dataset/arete data pairs]]
 
@@ -69,10 +76,4 @@ Nous Research post-trained Alibaba’s Qwen3.8-27B to create Arete-27B, a model 
 
 ![[topics/Platform/Hermes Bench]]
 
-![[topics/Concept/AI Alignment]]
-
 ![[topics/Concept/Political bias in AI]]
-
-![[topics/Model/Inkling]]
-
-![[topics/Concept/Open Weight Models]]

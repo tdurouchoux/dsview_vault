@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-22'
 link: https://github.com/microsoft/BitNet
 read_priority: 2
 relevance: 0

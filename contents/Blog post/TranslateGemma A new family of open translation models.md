@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-01'
 link: https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
 read_priority: 0
 relevance: 4

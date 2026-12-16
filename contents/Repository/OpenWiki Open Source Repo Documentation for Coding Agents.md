@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-22'
 link: https://www.langchain.com/blog/introducing-openwiki-an-open-source-agent-for-repo-documentation
 read_priority: 0
 relevance: 4

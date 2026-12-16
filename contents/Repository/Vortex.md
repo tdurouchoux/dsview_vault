@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-29'
 link: https://github.com/vortex-data/vortex
 read_priority: 0
 relevance: 5
@@ -56,31 +57,31 @@ Vortex is a high-performance, extensible columnar file format and toolkit optimi
 
 ## Links
 
+- [Vortex on PyPI](https://pypi.org/project/vortex-data/) : Python Package Index page for the Vortex Python library, providing installation and usage details.
 - [Vortex Documentation](https://docs.vortex.dev/) : Official documentation for Vortex, covering its architecture, features, installation, and usage guidelines.
 - [Vortex Performance Benchmarks](https://bench.vortex.dev) : Performance benchmarks comparing Vortex with other data formats and engines, highlighting its speed and efficiency.
-- [Vortex on PyPI](https://pypi.org/project/vortex-data/) : Python Package Index page for the Vortex Python library, providing installation and usage details.
 - [Vortex on Maven Central](https://central.sonatype.com/artifact/dev.vortex/vortex-spark_2.13) : Maven Central repository entry for the Vortex Spark integration, including versioning and dependency information.
 - [Vortex on Crates.io](https://crates.io/crates/vortex) : Rust crate registry page for Vortex, detailing its features, dependencies, and usage in Rust projects.
 
 
 ## Topics
 
-![[topics/Platform/Linux Foundation]]
-
-![[topics/Tool/vx]]
-
-![[topics/Library/Apache Arrow]]
-
-![[topics/Library/Apache DataFusion]]
-
 ![[topics/Library/DuckDB]]
+
+![[topics/Library/Polars]]
 
 ![[topics/Library/Apache Spark]]
 
 ![[topics/Library/Pandas]]
 
-![[topics/Library/Polars]]
+![[topics/Library/Apache Arrow]]
 
 ![[topics/Platform/Apache Iceberg]]
 
 ![[topics/Tool/Vortex]]
+
+![[topics/Library/Apache DataFusion]]
+
+![[topics/Platform/Linux Foundation]]
+
+![[topics/Tool/vx]]

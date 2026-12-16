@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-11'
 link: https://datacommons.org/
 read_priority: 0
 relevance: 5

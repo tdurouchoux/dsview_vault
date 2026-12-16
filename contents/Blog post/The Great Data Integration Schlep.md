@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-08'
 link: https://sarahconstantin.substack.com/p/the-great-data-integration-schlep
 read_priority: 4
 relevance: 0

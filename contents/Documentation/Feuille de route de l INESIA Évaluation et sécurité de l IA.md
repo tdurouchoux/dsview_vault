@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-02'
 link: https://www.sgdsn.gouv.fr/files/files/Nos_missions/Feuille%20de%20route%20INESIA%202026-2027.pdf
 read_priority: 3
 relevance: 0

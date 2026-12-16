@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-01-25'
 link: https://blog.dagworks.io/p/how-well-structured-should-your-data
 read_priority: 1
 relevance: 0

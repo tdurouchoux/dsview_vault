@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-21'
 link: https://github.com/pgjones/sql-tstring
 read_priority: 0
 relevance: 3

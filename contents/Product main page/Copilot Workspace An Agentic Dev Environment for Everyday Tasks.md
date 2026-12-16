@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-15'
 link: https://githubnext.com/projects/copilot-workspace
 read_priority: 2
 relevance: 0

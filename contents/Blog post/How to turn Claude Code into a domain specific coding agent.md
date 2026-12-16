@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-04'
 link: https://blog.langchain.com/how-to-turn-claude-code-into-a-domain-specific-coding-agent/
 read_priority: 0
 relevance: 4

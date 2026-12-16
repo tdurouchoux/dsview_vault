@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-25'
 link: https://github.com/NirDiamant/GenAI_Agents
 read_priority: 2
 relevance: 0
@@ -29,20 +30,20 @@ The repository is designed to cater to both beginners and experienced practition
 
 ## Topics
 
-![[topics/Concept/Retrieval Augmented Generation RAG]]
-
 ![[topics/Concept/Generative AI Agents]]
-
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
-
-![[topics/Concept/Model Context Protocol MCP]]
 
 ![[topics/Library/LangChain]]
 
-![[topics/Concept/CrewAI]]
+![[topics/Concept/LangGraph]]
+
+![[topics/Concept/Model Context Protocol MCP]]
 
 ![[topics/Concept/AutoGen]]
 
+![[topics/Concept/CrewAI]]
+
+![[topics/Concept/Retrieval Augmented Generation RAG]]
+
 ![[topics/Concept/Task Oriented AI]]
 
-![[topics/Concept/LangGraph]]
+![[topics/Concept/Agentic AI and Intelligent Delegation]]

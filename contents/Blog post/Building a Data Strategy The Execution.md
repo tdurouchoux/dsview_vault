@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-05'
 link: https://thedataecosystem.substack.com/p/issue-58-data-strategy-execution
 read_priority: 0
 relevance: 3

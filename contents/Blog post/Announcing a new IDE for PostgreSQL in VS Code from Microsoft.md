@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-28'
 link: https://techcommunity.microsoft.com/blog/adforpostgresql/announcing-a-new-ide-for-postgresql-in-vs-code-from-microsoft/4414648
 read_priority: 0
 relevance: 4

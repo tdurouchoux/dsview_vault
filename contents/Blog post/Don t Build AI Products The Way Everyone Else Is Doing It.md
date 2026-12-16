@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-11-23'
 link: https://www.builder.io/blog/build-ai/
 read_priority: 1
 relevance: 0

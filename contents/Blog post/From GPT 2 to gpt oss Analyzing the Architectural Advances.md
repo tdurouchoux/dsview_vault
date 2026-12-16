@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-12'
 link: https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the
 read_priority: 4
 relevance: 0

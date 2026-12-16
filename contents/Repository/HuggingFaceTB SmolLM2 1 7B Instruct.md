@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-01-08'
 link: https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct
 read_priority: 4
 relevance: 0

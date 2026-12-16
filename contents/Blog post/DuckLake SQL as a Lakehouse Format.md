@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-28'
 link: https://duckdb.org/2025/05/27/ducklake.html
 read_priority: 5
 relevance: 0

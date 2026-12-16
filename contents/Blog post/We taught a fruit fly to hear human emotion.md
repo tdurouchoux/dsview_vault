@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-27'
 link: https://oruk.ai/research/we-taught-a-fruit-fly-to-read-human-emotion
 read_priority: 0
 relevance: 3

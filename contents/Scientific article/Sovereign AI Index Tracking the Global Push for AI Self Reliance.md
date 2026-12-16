@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-10-08'
 link: https://interactives.cnas.org/reports/sovereign-ai-index/
 read_priority: 0
 relevance: 3
@@ -42,17 +43,9 @@ The Sovereign AI Index tracks global government-backed AI initiatives aimed at r
 
 ## Topics
 
-![[topics/Platform/Oracle Cloud]]
-
-![[topics/Tool/EuroHPC]]
+![[topics/Concept/Open Weight Models]]
 
 ![[topics/Model/Mistral]]
-
-![[topics/Tool/NVIDIA H200]]
-
-![[topics/Tool/AMD Instinct MI300A]]
-
-![[topics/Concept/Open Weight Models]]
 
 ![[topics/Platform/AWS]]
 
@@ -61,3 +54,11 @@ The Sovereign AI Index tracks global government-backed AI initiatives aimed at r
 ![[topics/Model/LLaMA]]
 
 ![[topics/Concept/Sovereign AI]]
+
+![[topics/Platform/Oracle Cloud]]
+
+![[topics/Tool/EuroHPC]]
+
+![[topics/Tool/NVIDIA H200]]
+
+![[topics/Tool/AMD Instinct MI300A]]

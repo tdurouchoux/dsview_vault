@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-20'
 link: https://arxiv.org/abs/2510.25992
 read_priority: 4
 relevance: 0

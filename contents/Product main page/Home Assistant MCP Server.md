@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-12-13'
 link: https://homeassistant-ai.github.io/ha-mcp/
 read_priority: 0
 relevance: 3
@@ -44,10 +45,10 @@ The Home Assistant MCP Server enables AI assistants to interact with Home Assist
 
 ## Topics
 
-![[topics/Platform/Home Assistant]]
-
-![[topics/Tool/Model Context Protocol MCP Server]]
+![[topics/Concept/Model Context Protocol MCP]]
 
 ![[topics/Tool/FastMCP]]
 
-![[topics/Concept/Model Context Protocol MCP]]
+![[topics/Tool/Model Context Protocol MCP Server]]
+
+![[topics/Platform/Home Assistant]]

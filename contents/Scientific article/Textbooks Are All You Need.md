@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-01-28'
 link: https://arxiv.org/pdf/2306.11644
 read_priority: 3
 relevance: 0

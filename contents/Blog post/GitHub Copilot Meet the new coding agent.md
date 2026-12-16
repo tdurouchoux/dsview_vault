@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-22'
 link: https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/
 read_priority: 2
 relevance: 0

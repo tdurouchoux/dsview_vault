@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-03-09'
 link: https://hex.tech/blog/myth-of-data-team-roi/
 read_priority: 0
 relevance: 3

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-13'
 link: https://developers.googleblog.com/en/introducing-gemma3/
 read_priority: 3
 relevance: 0

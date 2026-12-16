@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-01-18'
 link: https://pythonspeed.com/articles/numpy-2/
 read_priority: 1
 relevance: 0

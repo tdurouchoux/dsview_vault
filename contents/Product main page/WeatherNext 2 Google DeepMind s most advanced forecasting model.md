@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-07'
 link: https://blog.google/technology/google-deepmind/weathernext-2/
 read_priority: 0
 relevance: 4

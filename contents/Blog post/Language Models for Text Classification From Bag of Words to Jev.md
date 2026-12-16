@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-11-06'
 link: https://magazine.sebastianraschka.com/p/classifier-history-and-jev
 read_priority: 4
 relevance: 0
@@ -59,22 +60,22 @@ Jev is a new proprietary text classification model that offers fast, cheap, and 
 
 ## Topics
 
+![[topics/Model/GLoVe]]
+
+![[topics/Model/ModernBERT]]
+
+![[topics/Model/GPT]]
+
+![[topics/Model/BERT]]
+
+![[topics/Concept/Text to Text Framework]]
+
 ![[topics/Model/Jev]]
 
 ![[topics/Library/Word2Vec]]
-
-![[topics/Concept/Text to Text Framework]]
 
 ![[topics/Model/ULMFiT]]
 
 ![[topics/Model/GLiNER]]
 
 ![[topics/Concept/Reinforcement Learning for Calibrated Decisions RLCD]]
-
-![[topics/Model/GLoVe]]
-
-![[topics/Model/BERT]]
-
-![[topics/Model/ModernBERT]]
-
-![[topics/Model/GPT]]

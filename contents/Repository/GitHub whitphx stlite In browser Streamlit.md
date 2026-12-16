@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-02'
 link: https://github.com/whitphx/stlite
 read_priority: 1
 relevance: 0

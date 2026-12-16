@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-25'
 link: https://agent-plugins.org/
 read_priority: 0
 relevance: 4
@@ -43,8 +44,8 @@ Agent Plugins is an open standard for portable, reusable AI agent components tha
 
 ## Topics
 
-![[topics/Concept/Plugin based Architecture]]
+![[topics/Concept/Agent Skills]]
 
 ![[topics/Tool/MCP servers]]
 
-![[topics/Concept/Agent Skills]]
+![[topics/Concept/Plugin based Architecture]]

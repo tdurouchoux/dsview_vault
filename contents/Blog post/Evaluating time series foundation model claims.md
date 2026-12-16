@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-26'
 link: https://robjhyndman.com/hyndsight/foundation_models.html
 read_priority: 0
 relevance: 4
@@ -39,16 +40,16 @@ Time series foundation models shift forecasting workflows but have yet to prove 
 
 ## Topics
 
+![[topics/Model/Transformer]]
+
+![[topics/Concept/Exogenous Variables]]
+
 ![[topics/Concept/Data Contamination]]
+
+![[topics/Concept/Foundation Models]]
 
 ![[topics/Concept/Rolling Origin Backtesting]]
 
 ![[topics/Concept/MASE Mean Absolute Scaled Error]]
 
 ![[topics/Dataset/Time Series Datasets]]
-
-![[topics/Concept/Foundation Models]]
-
-![[topics/Model/Transformer]]
-
-![[topics/Concept/Exogenous Variables]]

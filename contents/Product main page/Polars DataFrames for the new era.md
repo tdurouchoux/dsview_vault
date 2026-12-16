@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-05'
 link: https://pola.rs/
 read_priority: 1
 relevance: 0

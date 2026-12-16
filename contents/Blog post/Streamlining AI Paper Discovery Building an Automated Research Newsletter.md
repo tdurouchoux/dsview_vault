@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://wesleypasfield.substack.com/p/streamlining-ai-paper-discovery-building
 read_priority: 4
 relevance: 0

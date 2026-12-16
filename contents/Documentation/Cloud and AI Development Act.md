@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-22'
 link: https://digital-strategy.ec.europa.eu/en/policies/cloud-and-ai-development-act
 read_priority: 0
 relevance: 4

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-07-03'
 link: https://www.dwarkeshpatel.com/p/francois-chollet
 read_priority: 1
 relevance: 0

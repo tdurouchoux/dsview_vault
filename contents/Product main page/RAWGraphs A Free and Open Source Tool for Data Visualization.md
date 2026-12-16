@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-19'
 link: https://www.rawgraphs.io/
 read_priority: 0
 relevance: 2

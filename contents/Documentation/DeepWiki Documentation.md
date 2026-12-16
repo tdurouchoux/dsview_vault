@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-05'
 link: https://docs.devin.ai/work-with-devin/deepwiki
 read_priority: 0
 relevance: 4

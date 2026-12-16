@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-15'
 link: https://app.lewagon.school/collections
 read_priority: 1
 relevance: 0

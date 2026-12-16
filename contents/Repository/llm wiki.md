@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-17'
 link: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 read_priority: 0
 relevance: 5

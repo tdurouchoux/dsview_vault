@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-16'
 link: https://www.arxival.xyz/
 read_priority: 5
 relevance: 0

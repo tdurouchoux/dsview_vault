@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-10-04'
 link: https://developer.chrome.com/blog/chrome-devtools-mcp
 read_priority: 5
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-21'
 link: https://huggingface.co/mistralai/Magistral-Small-2509
 read_priority: 0
 relevance: 3

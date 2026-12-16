@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-10-05'
 link: https://www.konbini.com/popculture/dans-son-episode-joan-is-awful-black-mirror-alerte-sur-les-derives-de-lia-et-met-un-bon-tacle-a-netflix/
 read_priority: 1
 relevance: 0

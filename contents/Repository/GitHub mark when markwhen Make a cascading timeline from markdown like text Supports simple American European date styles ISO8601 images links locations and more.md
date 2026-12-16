@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://github.com/mark-when/markwhen
 read_priority: 0
 relevance: 1

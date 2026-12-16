@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-22'
 link: https://rlhfbook.com/
 read_priority: 4
 relevance: 0

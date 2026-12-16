@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-10'
 link: https://www.openhands.dev/
 read_priority: 0
 relevance: 4
@@ -66,22 +67,22 @@ OpenHands is an open-source AI agent platform for autonomous software developmen
 
 ## Topics
 
-![[topics/Library/OpenHands SDK]]
+![[topics/Tool/Claude Code]]
+
+![[topics/Concept/Agentic Software Development]]
 
 ![[topics/Model/Sonnet]]
 
 ![[topics/Model/Opus]]
 
-![[topics/Tool/Codex]]
-
-![[topics/Tool/Gemini CLI]]
-
-![[topics/Platform/AMD Lemonade Server]]
-
-![[topics/Concept/Agentic Software Development]]
-
 ![[topics/Tool/OpenHands]]
 
 ![[topics/Model/Fable]]
 
-![[topics/Tool/Claude Code]]
+![[topics/Tool/Codex]]
+
+![[topics/Library/OpenHands SDK]]
+
+![[topics/Tool/Gemini CLI]]
+
+![[topics/Platform/AMD Lemonade Server]]

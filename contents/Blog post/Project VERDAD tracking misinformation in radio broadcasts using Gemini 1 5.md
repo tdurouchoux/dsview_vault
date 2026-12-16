@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-11-18'
 link: https://simonwillison.net/2024/Nov/7/project-verdad/
 read_priority: 2
 relevance: 0

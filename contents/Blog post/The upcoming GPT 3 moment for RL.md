@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-12'
 link: https://www.mechanize.work/blog/the-upcoming-gpt-3-moment-for-rl/
 read_priority: 5
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-10-19'
 link: https://tabby.tabbyml.com/
 read_priority: 1
 relevance: 0

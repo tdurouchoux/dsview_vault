@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-30'
 link: https://huggingface.co/mistralai/Devstral-Small-2505
 read_priority: 0
 relevance: 3

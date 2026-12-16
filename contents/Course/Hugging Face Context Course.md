@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-05-06'
 link: https://huggingface.co/context-course
 read_priority: 5
 relevance: 0

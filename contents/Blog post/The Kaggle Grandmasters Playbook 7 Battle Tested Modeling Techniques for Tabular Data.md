@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-10-16'
 link: https://developer.nvidia.com/blog/the-kaggle-grandmasters-playbook-7-battle-tested-modeling-techniques-for-tabular-data/
 read_priority: 5
 relevance: 0

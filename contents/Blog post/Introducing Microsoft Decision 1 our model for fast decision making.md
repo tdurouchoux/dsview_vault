@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-15'
 link: https://commandline.microsoft.com/microsoft-decision-1-model-foundry/
 read_priority: 0
 relevance: 3
@@ -55,18 +56,18 @@ Microsoft-Decision-1 is a new decision-scoring model optimized for low-latency, 
 
 ## Topics
 
-![[topics/Model/Microsoft Decision 1]]
+![[topics/Platform/Microsoft Azure AI Foundry]]
+
+![[topics/Platform/OpenRouter]]
 
 ![[topics/Model/Qwen3]]
 
-![[topics/Model/H2O Lightning 4B]]
-
 ![[topics/Model/GPT 5]]
 
-![[topics/Platform/Microsoft Azure AI Foundry]]
+![[topics/Model/Microsoft Decision 1]]
+
+![[topics/Model/H2O Lightning 4B]]
 
 ![[topics/Concept/Decision models]]
 
 ![[topics/Dataset/JevBench]]
-
-![[topics/Platform/OpenRouter]]

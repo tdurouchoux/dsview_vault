@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-05'
 link: https://arxiv.org/pdf/2601.12538
 read_priority: 5
 relevance: 0

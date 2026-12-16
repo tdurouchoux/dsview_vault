@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-04'
 link: https://github.com/stellargraph/stellargraph/tree/develop
 read_priority: 4
 relevance: 0

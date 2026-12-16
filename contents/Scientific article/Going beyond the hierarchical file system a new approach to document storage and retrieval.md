@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-04'
 link: https://pages.stern.nyu.edu/~marriaga/beyond-the-hfs.pdf
 read_priority: 5
 relevance: 0

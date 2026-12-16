@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://github.com/microsoft/markitdown
 read_priority: 0
 relevance: 5

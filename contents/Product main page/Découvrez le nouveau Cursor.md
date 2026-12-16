@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-06'
 link: https://cursor.com/fr/blog/cursor-3
 read_priority: 0
 relevance: 4

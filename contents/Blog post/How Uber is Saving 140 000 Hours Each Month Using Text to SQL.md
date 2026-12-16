@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-14'
 link: https://readmedium.com/https://medium.com/wrenai/how-uber-is-saving-140-000-hours-each-month-using-text-to-sql-and-how-you-can-harness-the-same-fb4818ae4ea3
 read_priority: 3
 relevance: 0

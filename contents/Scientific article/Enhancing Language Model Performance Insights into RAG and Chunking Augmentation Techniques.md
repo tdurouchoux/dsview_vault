@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-07-03'
 link: https://readmedium.com/enhancing-language-model-performance-insights-into-rag-and-chunking-augmentation-techniques-897ba15a04d6
 read_priority: 1
 relevance: 0

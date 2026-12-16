@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-27'
 link: https://github.com/pyg-team/pytorch_geometric
 read_priority: 0
 relevance: 5
@@ -56,13 +57,15 @@ PyTorch Geometric (PyG) is a PyTorch-based library for building and training Gra
 
 ## Topics
 
-![[topics/Library/PyTorch Geometric]]
+![[topics/Concept/Message Passing]]
 
 ![[topics/Model/Graph Neural Network]]
 
-![[topics/Model/GCNConv]]
-
 ![[topics/Model/Graph Attention Network GAT]]
+
+![[topics/Library/PyTorch Geometric]]
+
+![[topics/Model/GCNConv]]
 
 ![[topics/Dataset/Cora]]
 
@@ -71,5 +74,3 @@ PyTorch Geometric (PyG) is a PyTorch-based library for building and training Gra
 ![[topics/Tool/DataPipe]]
 
 ![[topics/Concept/Geometric Deep Learning]]
-
-![[topics/Concept/Message Passing]]

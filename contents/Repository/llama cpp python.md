@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-17'
 link: https://github.com/abetlen/llama-cpp-python
 read_priority: 0
 relevance: 5

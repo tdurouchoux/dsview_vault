@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-10-01'
 link: https://project.inria.fr/corese/
 read_priority: 0
 relevance: 4

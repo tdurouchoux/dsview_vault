@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-20'
 link: https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/
 read_priority: 2
 relevance: 0

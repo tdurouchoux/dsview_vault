@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-09'
 link: https://book.thedatascienceinterviewproject.com/
 read_priority: 0
 relevance: 5
@@ -46,16 +47,16 @@ This book is a free, web-based revision guide for data science interviews, cover
 
 ## Topics
 
-![[topics/Tool/Excel]]
-
-![[topics/Concept/A B Testing]]
+![[topics/Concept/Vector Database]]
 
 ![[topics/Library/PyCaret]]
 
-![[topics/Library/TensorFlow]]
+![[topics/Concept/Generative AI]]
 
 ![[topics/Concept/Clustering]]
 
-![[topics/Concept/Vector Database]]
+![[topics/Library/TensorFlow]]
 
-![[topics/Concept/Generative AI]]
+![[topics/Tool/Excel]]
+
+![[topics/Concept/A B Testing]]

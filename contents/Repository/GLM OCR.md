@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-01'
 link: https://github.com/zai-org/GLM-OCR
 read_priority: 0
 relevance: 4

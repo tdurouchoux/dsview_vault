@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-02'
 link: https://github.com/dleemiller/WordLlama
 read_priority: 3
 relevance: 0

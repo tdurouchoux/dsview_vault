@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-22'
 link: https://github.com/enjalot/latent-scope
 read_priority: 1
 relevance: 0

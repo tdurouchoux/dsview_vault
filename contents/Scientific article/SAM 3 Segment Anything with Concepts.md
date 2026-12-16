@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-04'
 link: https://arxiv.org/html/2511.16719v1
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-26'
 link: https://tangleml.com/
 read_priority: 0
 relevance: 4
@@ -39,6 +40,6 @@ Tangle is an open-source, visual ML pipeline editor developed by Shopify to simp
 
 ## Topics
 
-![[topics/Platform/Tangle]]
-
 ![[topics/Tool/GitHub]]
+
+![[topics/Platform/Tangle]]

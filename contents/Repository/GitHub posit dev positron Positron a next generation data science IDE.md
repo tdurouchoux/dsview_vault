@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-10-16'
 link: https://github.com/posit-dev/positron
 read_priority: 0
 relevance: 0

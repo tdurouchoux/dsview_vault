@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-26'
 link: https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-4-best-practices
 read_priority: 3
 relevance: 0

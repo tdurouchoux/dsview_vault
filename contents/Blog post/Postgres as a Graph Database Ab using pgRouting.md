@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-11'
 link: https://supabase.com/blog/pgrouting-postgres-graph-database
 read_priority: 3
 relevance: 0

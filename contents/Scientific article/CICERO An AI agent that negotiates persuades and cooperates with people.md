@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-12-15'
 link: https://ai.facebook.com/blog/cicero-ai-negotiates-persuades-and-cooperates-with-people/
 read_priority: 1
 relevance: 0

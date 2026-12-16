@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-08'
 link: https://www.kaggle.com/whitepaper-agents
 read_priority: 0
 relevance: 4

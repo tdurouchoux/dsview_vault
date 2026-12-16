@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-02-08'
 link: https://huggingface.co/chat/assistants
 read_priority: 1
 relevance: 0

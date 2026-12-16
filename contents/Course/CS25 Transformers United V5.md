@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-03-02'
 link: https://web.stanford.edu/class/cs25/index.html
 read_priority: 1
 relevance: 0

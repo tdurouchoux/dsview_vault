@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://www.anthropic.com/research/alignment-faking
 read_priority: 4
 relevance: 0

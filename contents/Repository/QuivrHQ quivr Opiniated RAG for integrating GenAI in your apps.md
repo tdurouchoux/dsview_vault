@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-10-12'
 link: https://github.com/StanGirard/quivr
 read_priority: 1
 relevance: 0

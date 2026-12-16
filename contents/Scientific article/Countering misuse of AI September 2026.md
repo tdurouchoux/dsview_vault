@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-09-27'
 link: https://www.anthropic.com/threat-intelligence-report-september-2026
 read_priority: 2
 relevance: 0
@@ -91,18 +92,6 @@ Anthropic’s September 2026 report details global misuse of its Claude AI model
 
 ## Topics
 
-![[topics/Model/Fable]]
-
-![[topics/Model/Mythos]]
-
-![[topics/Tool/PentAGI]]
-
-![[topics/Concept/Illicit distillation]]
-
-![[topics/Concept/AI supply chain]]
-
-![[topics/Concept/Agentic Frameworks]]
-
 ![[topics/Concept/Chain of Thought CoT]]
 
 ![[topics/Model/Claude]]
@@ -110,3 +99,15 @@ Anthropic’s September 2026 report details global misuse of its Claude AI model
 ![[topics/Tool/Claude Code]]
 
 ![[topics/Model/Opus]]
+
+![[topics/Concept/Agentic Frameworks]]
+
+![[topics/Model/Mythos]]
+
+![[topics/Model/Fable]]
+
+![[topics/Tool/PentAGI]]
+
+![[topics/Concept/Illicit distillation]]
+
+![[topics/Concept/AI supply chain]]

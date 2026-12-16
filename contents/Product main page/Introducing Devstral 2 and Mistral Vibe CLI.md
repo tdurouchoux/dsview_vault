@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-01-06'
 link: https://mistral.ai/news/devstral-2-vibe-cli
 read_priority: 0
 relevance: 5

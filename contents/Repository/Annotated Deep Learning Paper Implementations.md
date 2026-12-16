@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-11-23'
 link: https://github.com/labmlai/annotated_deep_learning_paper_implementations
 read_priority: 1
 relevance: 0

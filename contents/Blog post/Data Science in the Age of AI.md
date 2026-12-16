@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-27'
 link: https://www.robinlinacre.com/data_science_age_ai/
 read_priority: 0
 relevance: 3
@@ -54,18 +55,18 @@ The rise of LLMs has fundamentally transformed data science work, shifting the f
 
 ## Topics
 
+![[topics/Library/DuckDB]]
+
+![[topics/Concept/Feedback Loops]]
+
+![[topics/Library/Splink]]
+
+![[topics/Concept/Human in the Loop]]
+
 ![[topics/Platform/DuckDB WASM]]
+
+![[topics/Concept/Semi autonomous research]]
 
 ![[topics/Library/Apache Commons]]
 
 ![[topics/Model/DoubleMetaphone]]
-
-![[topics/Concept/Feedback Loops]]
-
-![[topics/Concept/Semi autonomous research]]
-
-![[topics/Library/Splink]]
-
-![[topics/Library/DuckDB]]
-
-![[topics/Concept/Human in the Loop]]

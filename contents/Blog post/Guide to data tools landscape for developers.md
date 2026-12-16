@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-22'
 link: https://sinja.io/blog/data-landscape-guide-for-developers
 read_priority: 0
 relevance: 5

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-03-11'
 link: https://github.com/thalissonvs/pydoll
 read_priority: 1
 relevance: 0

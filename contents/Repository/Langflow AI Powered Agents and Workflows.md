@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-28'
 link: https://github.com/langflow-ai/langflow
 read_priority: 0
 relevance: 3

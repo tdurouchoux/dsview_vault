@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-21'
 link: https://github.com/ascorbic/unpic-placeholder
 read_priority: 1
 relevance: 0

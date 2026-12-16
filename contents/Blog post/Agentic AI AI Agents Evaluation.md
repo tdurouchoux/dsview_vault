@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-08-03'
 link: https://www.youtube.com/watch?v=-5yW3_EbnAw&list=PLw-i55H2Io6i7oaSoQSfMNGibiXtfr1Mn&index=1
 read_priority: 0
 relevance: 1

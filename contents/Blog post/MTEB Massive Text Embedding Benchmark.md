@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-20'
 link: https://huggingface.co/blog/mteb
 read_priority: 4
 relevance: 0

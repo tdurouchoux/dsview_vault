@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-12'
 link: https://juba.github.io/pyobsplot/
 read_priority: 0
 relevance: 4

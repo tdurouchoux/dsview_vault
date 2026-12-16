@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-03-14'
 link: https://blog.probabl.ai/skore-is-live
 read_priority: 0
 relevance: 4

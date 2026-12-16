@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-04-27'
 link: https://github.com/santifer/career-ops
 read_priority: 0
 relevance: 5

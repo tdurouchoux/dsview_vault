@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-09-25'
 link: https://kedro.org/blog/building-scalable-data-pipelines-with-kedro-and-ibis
 read_priority: 0
 relevance: 0

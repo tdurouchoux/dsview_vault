@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-03'
 link: https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/
 read_priority: 0
 relevance: 5

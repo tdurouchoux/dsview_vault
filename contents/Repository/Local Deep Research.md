@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-19'
 link: https://github.com/LearningCircuit/local-deep-research
 read_priority: 2
 relevance: 0

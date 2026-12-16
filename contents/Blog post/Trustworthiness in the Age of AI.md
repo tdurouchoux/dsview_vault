@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2024-12-28'
 link: https://jfkirk.github.io/posts/trustworthiness-ai/
 read_priority: 1
 relevance: 0

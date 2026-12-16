@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-09'
 link: https://datacompass.ai/
 read_priority: 0
 relevance: 5

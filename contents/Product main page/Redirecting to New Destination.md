@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-27'
 link: https://dspy.ai/deep-dive/optimizers/miprov2/
 read_priority: 4
 relevance: 0

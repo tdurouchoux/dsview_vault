@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-03-31'
 link: https://blog.xiangpeng.systems/posts/vector-search-with-parquet-datafusion/
 read_priority: 0
 relevance: 3

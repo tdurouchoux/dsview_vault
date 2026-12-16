@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-11-26'
 link: https://www.amazon.science/blog/introducing-chronos-2-from-univariate-to-universal-forecasting
 read_priority: 5
 relevance: 0

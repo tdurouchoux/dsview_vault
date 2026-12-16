@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-29'
 link: https://blog.edward-li.com/tech/advanced-python-features/
 read_priority: 0
 relevance: 4

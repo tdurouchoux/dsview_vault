@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-30'
 link: https://columnar.tech/blog/fifty-years-of-the-data-stack/
 read_priority: 0
 relevance: 4
@@ -58,20 +59,20 @@ An interactive timeline traces the evolution of the data stack from 1976 to 2026
 
 ![[topics/Platform/AWS S3]]
 
+![[topics/Library/Apache Arrow]]
+
 ![[topics/Platform/Apache Iceberg]]
+
+![[topics/Concept/Lakehouse]]
+
+![[topics/Platform/Databricks]]
+
+![[topics/Platform/Snowflake]]
+
+![[topics/Tool/ADBC]]
+
+![[topics/Concept/Agentic Architecture]]
 
 ![[topics/Library/ODBC]]
 
 ![[topics/Library/JDBC]]
-
-![[topics/Concept/Agentic Architecture]]
-
-![[topics/Library/Apache Arrow]]
-
-![[topics/Tool/ADBC]]
-
-![[topics/Platform/Snowflake]]
-
-![[topics/Platform/Databricks]]
-
-![[topics/Concept/Lakehouse]]

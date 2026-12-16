@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-02-19'
 link: https://css-polytechnique.github.io/css-ipp-materials/pages/bertopic-tutorial.html
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-07-10'
 link: https://readmedium.com/principal-components-analysis-pca-through-a-latent-variable-lens-2c2e5392a3a0
 read_priority: 1
 relevance: 0

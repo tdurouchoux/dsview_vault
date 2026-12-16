@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-09-17'
 link: https://agentclientprotocol.com/overview/introduction
 read_priority: 0
 relevance: 5

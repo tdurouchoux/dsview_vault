@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-22'
 link: https://p.migdal.pl/blog/2025/01/dont-use-cosine-similarity
 read_priority: 0
 relevance: 5

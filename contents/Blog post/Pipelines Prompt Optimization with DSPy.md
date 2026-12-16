@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-03-02'
 link: https://www.dbreunig.com/2024/12/12/pipelines-prompt-optimization-with-dspy.html
 read_priority: 0
 relevance: 4

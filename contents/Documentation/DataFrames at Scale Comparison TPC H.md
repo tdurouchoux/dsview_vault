@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-09-04'
 link: https://docs.coiled.io/blog/tpch.html
 read_priority: 1
 relevance: 0

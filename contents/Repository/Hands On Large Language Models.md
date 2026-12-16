@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-02-18'
 link: https://github.com/HandsOnLLM/Hands-On-Large-Language-Models
 read_priority: 0
 relevance: 5

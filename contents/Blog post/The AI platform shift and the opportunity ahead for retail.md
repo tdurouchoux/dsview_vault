@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-28'
 link: https://blog.google/company-news/inside-google/message-ceo/nrf-2026-remarks/
 read_priority: 3
 relevance: 0

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-04'
 link: https://huggingface.co/blog/transformers-v5
 read_priority: 3
 relevance: 0

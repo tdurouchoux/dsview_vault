@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-03'
 link: https://plotly.com/python/dumbbell-plots/
 read_priority: 1
 relevance: 0

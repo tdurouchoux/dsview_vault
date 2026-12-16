@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-09'
 link: https://ai.meta.com/blog/llama-4-multimodal-intelligence/
 read_priority: 2
 relevance: 0

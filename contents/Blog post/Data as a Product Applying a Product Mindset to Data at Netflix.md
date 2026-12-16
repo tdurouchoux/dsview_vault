@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-13'
 link: https://netflixtechblog.medium.com/data-as-a-product-applying-a-product-mindset-to-data-at-netflix-4a4d1287a31d
 read_priority: 0
 relevance: 3

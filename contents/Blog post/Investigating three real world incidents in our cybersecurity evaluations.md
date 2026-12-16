@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-08-04'
 link: https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
 read_priority: 2
 relevance: 0

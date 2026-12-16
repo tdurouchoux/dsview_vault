@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-04-24'
 link: https://outline.incubateur.net/s/alliance/doc/allance-vqXmAVhCQh
 read_priority: 1
 relevance: 0

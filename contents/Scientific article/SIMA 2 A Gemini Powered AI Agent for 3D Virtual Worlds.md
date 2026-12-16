@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-12-07'
 link: https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/
 read_priority: 0
 relevance: 3

@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-22'
 link: https://ai.pydantic.dev/
 read_priority: 0
 relevance: 3

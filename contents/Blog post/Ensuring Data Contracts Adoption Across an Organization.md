@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-04-19'
 link: https://cleandataarchitecture.substack.com/p/ensuring-data-contracts-adoption
 read_priority: 0
 relevance: 2

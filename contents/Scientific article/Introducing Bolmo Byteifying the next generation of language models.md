@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-01-15'
 link: https://allenai.org/blog/bolmo
 read_priority: 4
 relevance: 0

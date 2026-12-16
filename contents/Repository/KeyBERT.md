@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-15'
 link: https://maartengr.github.io/KeyBERT/
 read_priority: 0
 relevance: 4

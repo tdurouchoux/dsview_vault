@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-21'
 link: https://www.deeplearning.ai/short-courses/building-ai-browser-agents/
 read_priority: 5
 relevance: 0

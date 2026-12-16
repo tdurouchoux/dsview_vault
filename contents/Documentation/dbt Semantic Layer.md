@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-07-22'
 link: https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl
 read_priority: 0
 relevance: 5

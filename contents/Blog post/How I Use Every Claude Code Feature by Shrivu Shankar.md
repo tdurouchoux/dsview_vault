@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-12-08'
 link: https://blog.sshh.io/p/how-i-use-every-claude-code-feature
 read_priority: 5
 relevance: 0

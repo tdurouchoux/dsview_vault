@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-01-12'
 link: https://readmedium.com/https://towardsdatascience.com/what-does-entropy-measure-an-intuitive-explanation-a7f7e5d16421
 read_priority: 1
 relevance: 0

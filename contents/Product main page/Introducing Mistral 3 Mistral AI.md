@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-02-19'
 link: https://mistral.ai/fr/news/mistral-3
 read_priority: 0
 relevance: 4

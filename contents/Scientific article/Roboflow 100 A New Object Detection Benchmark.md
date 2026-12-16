@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2022-12-07'
 link: https://www.rf100.org/
 read_priority: 1
 relevance: 0

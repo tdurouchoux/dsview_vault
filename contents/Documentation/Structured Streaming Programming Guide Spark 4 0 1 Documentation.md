@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-04-02'
 link: https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html
 read_priority: 4
 relevance: 0

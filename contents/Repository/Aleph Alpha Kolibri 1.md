@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-11-06'
 link: https://huggingface.co/Aleph-Alpha/Kolibri-1
 read_priority: 0
 relevance: 3
@@ -62,22 +63,22 @@ Kolibri-1 is Aleph Alpha’s 78B-parameter Mixture-of-Experts (MoE) reasoning mo
 
 ## Topics
 
-![[topics/Model/Kolibri 1]]
+![[topics/Library/vLLM]]
+
+![[topics/Concept/Tool Calling]]
 
 ![[topics/Concept/Mixture of Experts MoE]]
+
+![[topics/Platform/Hugging Face]]
+
+![[topics/Library/Transformers]]
+
+![[topics/Concept/Reasoning Effort]]
+
+![[topics/Tool/SGLang]]
+
+![[topics/Model/Kolibri 1]]
 
 ![[topics/Dataset/RULER]]
 
 ![[topics/Dataset/HELMET]]
-
-![[topics/Concept/Reasoning Effort]]
-
-![[topics/Concept/Tool Calling]]
-
-![[topics/Library/Transformers]]
-
-![[topics/Library/vLLM]]
-
-![[topics/Tool/SGLang]]
-
-![[topics/Platform/Hugging Face]]

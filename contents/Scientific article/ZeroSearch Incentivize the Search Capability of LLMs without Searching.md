@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-05-09'
 link: https://alibaba-nlp.github.io/ZeroSearch/
 read_priority: 2
 relevance: 0

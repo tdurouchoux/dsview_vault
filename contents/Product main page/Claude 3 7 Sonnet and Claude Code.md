@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2025-02-25'
 link: https://www.anthropic.com/news/claude-3-7-sonnet
 read_priority: 2
 relevance: 0

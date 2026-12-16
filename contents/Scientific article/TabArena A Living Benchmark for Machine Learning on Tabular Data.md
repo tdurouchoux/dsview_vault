@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2026-04-15'
 link: https://arxiv.org/pdf/2506.16791
 read_priority: 5
 relevance: 0

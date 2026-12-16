@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-01-08'
 link: https://simonwillison.net/2024/Dec/31/llms-in-2024/
 read_priority: 0
 relevance: 3

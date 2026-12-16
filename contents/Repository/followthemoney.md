@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-05-06'
 link: https://followthemoney.tech/
 read_priority: 0
 relevance: 5

@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2023-09-28'
 link: https://cognitiveclass.ai/
 read_priority: 1
 relevance: 0

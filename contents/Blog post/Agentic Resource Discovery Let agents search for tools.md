@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-06-22'
 link: https://huggingface.co/blog/agentic-resource-discovery-launch
 read_priority: 0
 relevance: 5

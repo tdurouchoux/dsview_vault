@@ -1,5 +1,6 @@
 ---
 already_read: false
+date: '2024-06-05'
 link: https://www.oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/
 read_priority: 1
 relevance: 0

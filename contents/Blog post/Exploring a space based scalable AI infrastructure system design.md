@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2025-11-20'
 link: https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/
 read_priority: 0
 relevance: 4

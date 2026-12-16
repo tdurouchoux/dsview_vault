@@ -1,5 +1,6 @@
 ---
 already_read: true
+date: '2026-09-12'
 link: https://deepseek.com/harness/en/
 read_priority: 0
 relevance: 3
@@ -50,14 +51,14 @@ DeepSeek Harness is a modular, plugin-based framework for building and customizi
 
 ## Topics
 
+![[topics/Concept/Agent Harness]]
+
+![[topics/Concept/Plugin based Architecture]]
+
 ![[topics/Platform/DeepSeek Harness]]
 
 ![[topics/Library/Cordis]]
 
 ![[topics/Tool/dsh]]
 
-![[topics/Concept/Plugin based Architecture]]
-
 ![[topics/Concept/Runtime Modes]]
-
-![[topics/Concept/Agent Harness]]
