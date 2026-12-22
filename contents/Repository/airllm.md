@@ -54,7 +54,7 @@ AirLLM enables running and training massive LLMs (up to 2.8T parameters) on cons
 
 ![[topics/Concept/Model Compression]]
 
-![[topics/Model/DeepSeek V3]]
+![[topics/Library/DeepSeek]]
 
 ![[topics/Model/LLaMA]]
 

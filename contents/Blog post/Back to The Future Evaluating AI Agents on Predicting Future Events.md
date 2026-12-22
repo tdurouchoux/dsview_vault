@@ -26,7 +26,7 @@ The document discusses the evaluation of AI agents' ability to predict future ev
 
 ## Topics
 
-![[topics/Model/DeepSeek V3]]
+![[topics/Library/DeepSeek]]
 
 ![[topics/Concept/SmolAgents]]
 
