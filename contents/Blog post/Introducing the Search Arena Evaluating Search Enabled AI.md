@@ -41,7 +41,7 @@ The dataset and analysis code have been open-sourced for further exploration and
 
 ![[topics/Concept/Citation Count]]
 
-![[topics/Concept/Search Augmented LLM Systems]]
+![[topics/Concept/Conversational search]]
 
 ![[topics/Concept/Human Preference]]
 
