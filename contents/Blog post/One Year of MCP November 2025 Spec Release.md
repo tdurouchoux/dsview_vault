@@ -53,7 +53,7 @@ To get started with the latest MCP specification release, resources include the 
 
 ![[topics/Concept/URL Mode Elicitation]]
 
-![[topics/Concept/Task based Workflows]]
+![[topics/Tool/Tasks]]
 
 ![[topics/Concept/Sampling with Tools]]
 
