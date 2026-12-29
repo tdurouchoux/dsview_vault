@@ -24,7 +24,7 @@ The document provides a comprehensive review of AI Agents and Agentic AI, focusi
 
 ## Topics
 
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
+![[topics/Concept/Agentic Intelligence]]
 
 ![[topics/Concept/Generative AI]]
 

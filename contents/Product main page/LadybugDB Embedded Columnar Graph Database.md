@@ -31,7 +31,7 @@ LadybugDB is an embedded columnar graph database designed for highly regulated i
 
 ## Topics
 
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
+![[topics/Concept/Agentic Intelligence]]
 
 ![[topics/Concept/Columnar Storage and Processing]]
 

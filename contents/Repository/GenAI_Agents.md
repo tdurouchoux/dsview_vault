@@ -46,4 +46,4 @@ The repository is designed to cater to both beginners and experienced practition
 
 ![[topics/Concept/Task Oriented AI]]
 
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
+![[topics/Concept/Agentic Intelligence]]

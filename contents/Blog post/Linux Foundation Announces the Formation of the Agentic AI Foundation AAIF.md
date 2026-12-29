@@ -32,7 +32,7 @@ Platinum members of the AAIF include AWS, Anthropic, Block, Bloomberg, Cloudflar
 
 ## Topics
 
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
+![[topics/Concept/Agentic Intelligence]]
 
 ![[topics/Concept/Model Context Protocol MCP]]
 

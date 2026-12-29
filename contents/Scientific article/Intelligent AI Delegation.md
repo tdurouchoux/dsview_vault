@@ -37,7 +37,7 @@ Intelligent AI delegation is a framework for AI agents to decompose complex task
 
 ## Topics
 
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
+![[topics/Concept/Agentic Intelligence]]
 
 ![[topics/Concept/Multi Agent Systems]]
 

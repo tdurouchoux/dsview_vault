@@ -52,7 +52,7 @@ These insights underscore the importance of careful implementation, continuous f
 
 ![[topics/Concept/Retrieval Augmented Generation RAG]]
 
-![[topics/Concept/Agentic AI and Intelligent Delegation]]
+![[topics/Concept/Agentic Intelligence]]
 
 ![[topics/Concept/Controller Delegate Pattern]]
 
